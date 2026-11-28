@@ -1,0 +1,33 @@
+Project_Code,Project_Name,Developer_Name,Micro_Market,Corridor_Zone,Construction_Stage,Launch_Year,Metro_Proximity_Km,Base_Launch_Rate_PerSqFt
+P-001,The Varanda,Merlin Group,Lake Town,North Kolkata,Under Construction,2023,1.8,8200
+P-002,Natural City Lake Town,Natural Group,Lake Town,North Kolkata,Ready,2020,1.5,7600
+P-003,Bangur Heights,Amrit Group,Bangur Avenue,North Kolkata,Ready,2021,1.2,7800
+P-004,Bangur Residency,Poddar Projects,Bangur Avenue,North Kolkata,Under Construction,2024,1.4,8100
+P-005,Diamond City North,Diamond Group,Nagerbazar,North Kolkata,Ready,2019,2.2,5400
+P-006,Merlin Warden Lakeview,Merlin Group,Nagerbazar,North Kolkata,Under Construction,2023,2.5,5900
+P-007,Merlin Urvan,Merlin Group,Dum Dum Road,North Kolkata,Under Construction,2022,0.8,6200
+P-008,Clubtown Estates,Space Group,Dum Dum Road,North Kolkata,Ready,2018,0.6,5700
+P-009,Sreebhumi Regency,PS Group & Srijan,Sribhumi,North Kolkata,Ready,2020,1.1,7200
+P-010,Avani Oxford VIP,Avani Group,Sribhumi,North Kolkata,Ready,2017,1.3,6900
+P-011,Natural Heights,Natural Group,Ultadanga,North-Central,Ready,2019,0.5,9800
+P-012,Silver Spring Ultadanga,Salarpuria Sattva,Ultadanga,North-Central,Under Construction,2023,0.7,10500
+P-013,PS Panache,PS Group,New Town AA-I,East Kolkata,Ready,2020,1.5,7500
+P-014,One Rajarhat,Anik Group,New Town AA-I,East Kolkata,Ready,2019,1,8200
+P-015,Mani Casadona,Mani Group,New Town AA-II,East Kolkata,Ready,2021,2,6900
+P-016,Elita Garden Vista,Sureka Group,New Town AA-III,East Peripheral,Ready,2018,3.5,5600
+P-017,Siddha Galaxia,Siddha Group,Rajarhat Chowmatha,East Peripheral,Under Construction,2022,4.2,4800
+P-018,Chinar Residency,Siddha Group,Chinar Park,North-East,Ready,2020,0.4,5900
+P-019,Urbana,Bengal NRI Complex,EM Bypass South,South Prime,Ready,2016,1.8,11500
+P-020,Utalika Luxury,Ambuja Neotia,EM Bypass South,South Prime,Under Construction,2023,1.2,11000
+P-021,Mani Imperial,Mani Group,EM Bypass North,South Prime,Ready,2018,0.5,12500
+P-022,Queen's Court,Orbit Group,Ballygunge Circular,Central South,Ready,2021,0.9,16500
+P-023,The Reserve,PS Group,Ballygunge Circular,Central South,Under Construction,2024,1.1,17800
+P-024,Navyom,PS Group & Primarc,Alipore,Central South,Under Construction,2023,1.5,15000
+P-025,Southwinds,Primarc & Srijan,Garia / Southern Bypass,South Extension,Under Construction,2022,2.8,5400
+P-026,Eden Richmond Park,Eden Group,Garia / Southern Bypass,South Extension,Ready,2019,2.1,4900
+P-027,Gems City,Gems Group,Joka / DH Road,South West,Under Construction,2021,3.2,4100
+P-028,DTC Sojon,DTC Group,Joka / DH Road,South West,Ready,2020,2.4,4300
+P-029,Godrej Prakriti,Godrej Properties,BT Road / Sodepur,North Suburban,Ready,2017,2.5,4600
+P-030,Merlin Serenia,Merlin Group,BT Road / Sodepur,North Suburban,Under Construction,2023,1.9,4900
+P-031,Merlin Avana,Merlin Group,Behala Chowrasta,South West,Under Construction,2022,1.3,6300
+P-032,Signum Parkwoods,Signum Group,Madhyamgram,North Suburban,Ready,2020,4.5,3900

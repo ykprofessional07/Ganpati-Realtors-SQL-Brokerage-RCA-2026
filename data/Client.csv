@@ -1,0 +1,1001 @@
+Client_ID,Client_Name,Age,Contact_Number,Occupation_Type,Resident_Status,Financing_Type,Buyer_Persona,Current_Residence_City
+CLT-1001,Ananya Mitra,62,+91 9163603519,Corporate Executive,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1002,Manoj Bhattacharya,28,+91 9874905537,Corporate Executive,Resident Indian,Home Loan - PSU Bank,Retirement Planner,Kolkata
+CLT-1003,Sayan Banerjee,35,+91 9433774312,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1004,Sayan Kandoi,32,+91 9836339439,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,Retirement Planner,Kolkata
+CLT-1005,Rajesh Bose,40,+91 8335557699,Business Owner / Trader,Resident Indian,Self-Funded / Full Equity,Upgrader / Luxury Buyer,Kolkata
+CLT-1006,Tanmoy Chatterjee,42,+91 8335180733,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Mumbai / Pune
+CLT-1007,Subhashis Choudhury,45,+91 9874747909,IT / Tech Professional,Resident Indian,Home Loan - PSU Bank,First-time Homebuyer,Dubai
+CLT-1008,Tanmoy Agarwal,58,+91 7003527856,Chartered Accountant / Lawyer,Resident Indian,Self-Funded / Full Equity,First-time Homebuyer,Kolkata
+CLT-1009,Deepak Dutta,52,+91 9830449356,Corporate Executive,Resident Indian,Home Loan - PSU Bank,Retirement Planner,Kolkata
+CLT-1010,Kunal Das,35,+91 7003056274,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1011,Pradip Bose,43,+91 7003489384,Corporate Executive,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1012,Ananya Das,40,+91 7004823895,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Howrah
+CLT-1013,Rohan Mukherjee,39,+91 9831611025,IT / Tech Professional,Resident Indian,Home Loan - PSU Bank,Upgrader / Luxury Buyer,Hooghly / Durgapur
+CLT-1014,Ananya Das,43,+91 8335863547,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,Real Estate Investor,Kolkata
+CLT-1015,Abhishek Bhattacharya,53,+91 9830059140,IT / Tech Professional,Resident Indian,Home Loan - PSU Bank,First-time Homebuyer,Kolkata
+CLT-1016,Payel Bose,27,+91 8334038035,Chartered Accountant / Lawyer,Resident Indian,Home Loan - PSU Bank,Real Estate Investor,Siliguri
+CLT-1017,Sandip Mitra,51,+91 9875706062,Business Owner / Trader,Resident Indian,Self-Funded / Full Equity,First-time Homebuyer,Kolkata
+CLT-1018,Deepak Mitra,29,+91 9163720721,IT / Tech Professional,Resident Indian,Home Loan - PSU Bank,Upgrader / Luxury Buyer,Howrah
+CLT-1019,Vikram Agarwal,26,+91 9830211501,IT / Tech Professional,Resident Indian,Home Loan - PSU Bank,First-time Homebuyer,Kolkata
+CLT-1020,Tanmoy Mitra,32,+91 9875230766,Corporate Executive,Resident Indian,Home Loan - Private Bank,Retirement Planner,Kolkata
+CLT-1021,Sourav Chatterjee,41,+91 9836992106,IT / Tech Professional,Resident Indian,Home Loan - PSU Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1022,Tanmoy Sen,26,+91 8334167086,Corporate Executive,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1023,Sunita Chatterjee,40,+91 9836767584,Business Owner / Trader,Resident Indian,Self-Funded / Full Equity,First-time Homebuyer,Kolkata
+CLT-1024,Abhishek Mukherjee,36,+91 9836207127,Corporate Executive,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1025,Sunita Das,45,+91 8335334546,Business Owner / Trader,NRI - Middle East,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1026,Arindam Roy,30,+91 9831696064,Corporate Executive,Resident Indian,Home Loan - PSU Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1027,Sanjay Agarwal,44,+91 9836231104,Chartered Accountant / Lawyer,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Bengaluru
+CLT-1028,Sunita Banerjee,36,+91 9433912663,IT / Tech Professional,Resident Indian,Self-Funded / Full Equity,Upgrader / Luxury Buyer,Kolkata
+CLT-1029,Shweta Mukherjee,66,+91 9874458142,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Singapore / London
+CLT-1030,Subhashis Banerjee,35,+91 9433957097,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Howrah
+CLT-1031,Amit Kandoi,34,+91 9163601208,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,Retirement Planner,Kolkata
+CLT-1032,Aparna Dutta,38,+91 8335186855,Doctor / Healthcare,Resident Indian,Home Loan - PSU Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1033,Abhishek Kandoi,31,+91 9163399164,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,Retirement Planner,Dubai
+CLT-1034,Indranil Sen,28,+91 9163514938,IT / Tech Professional,NRI - Middle East,Home Loan - Private Bank,Retirement Planner,Dubai
+CLT-1035,Amit Mitra,33,+91 9875104859,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1036,Aparna Mukherjee,38,+91 6290649548,IT / Tech Professional,Resident Indian,Self-Funded / Full Equity,First-time Homebuyer,Kolkata
+CLT-1037,Sourav Singhania,50,+91 9875718469,IT / Tech Professional,Resident Indian,Home Loan - PSU Bank,First-time Homebuyer,Kolkata
+CLT-1038,Priya Sharma,27,+91 9830949150,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1039,Rituparna Agarwal,52,+91 9836432947,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1040,Tanmoy Singhania,29,+91 9163306725,Doctor / Healthcare,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Hooghly / Durgapur
+CLT-1041,Sandip Agarwal,44,+91 9831675547,IT / Tech Professional,Resident Indian,Home Loan - PSU Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1042,Sunita Kandoi,62,+91 9830933223,Business Owner / Trader,Resident Indian,Home Loan - PSU Bank,First-time Homebuyer,Kolkata
+CLT-1043,Arindam Chakraborty,26,+91 9163018914,IT / Tech Professional,Resident Indian,Home Loan - PSU Bank,First-time Homebuyer,Mumbai / Pune
+CLT-1044,Swati Chatterjee,28,+91 7003870087,IT / Tech Professional,Resident Indian,Self-Funded / Full Equity,Upgrader / Luxury Buyer,Kolkata
+CLT-1045,Rajesh Mukherjee,33,+91 7004862214,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1046,Alok Gupta,67,+91 6290251240,IT / Tech Professional,Resident Indian,Home Loan - PSU Bank,Real Estate Investor,Kolkata
+CLT-1047,Shweta Chakraborty,37,+91 9830986072,Corporate Executive,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1048,Tanmoy Banerjee,45,+91 8335406455,Corporate Executive,Resident Indian,Self-Funded / Full Equity,Retirement Planner,Bengaluru
+CLT-1049,Payel Mitra,44,+91 8335818989,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Dubai
+CLT-1050,Debasish Banerjee,65,+91 7004606945,Chartered Accountant / Lawyer,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1051,Manish Choudhury,40,+91 7004646827,IT / Tech Professional,Resident Indian,Self-Funded / Full Equity,First-time Homebuyer,Siliguri
+CLT-1052,Sneha Ghosh,26,+91 9831613621,Corporate Executive,Resident Indian,Self-Funded / Full Equity,Upgrader / Luxury Buyer,Siliguri
+CLT-1053,Deepak Bhattacharya,28,+91 9163960721,Corporate Executive,Resident Indian,Self-Funded / Full Equity,First-time Homebuyer,Kolkata
+CLT-1054,Ananya Chakraborty,31,+91 9836479666,Corporate Executive,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1055,Sunita Kandoi,43,+91 8335035810,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,Retirement Planner,Bengaluru
+CLT-1056,Sneha Ghosh,58,+91 7004162916,Corporate Executive,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1057,Sandip Mitra,36,+91 9831263048,Corporate Executive,Resident Indian,Home Loan - PSU Bank,First-time Homebuyer,Kolkata
+CLT-1058,Ananya Gupta,39,+91 8335898634,Business Owner / Trader,NRI - Middle East,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1059,Vikram Agarwal,47,+91 9830027131,Doctor / Healthcare,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Bengaluru
+CLT-1060,Sourav Chakraborty,43,+91 9874804808,IT / Tech Professional,Resident Indian,Self-Funded / Full Equity,Real Estate Investor,Kolkata
+CLT-1061,Ananya Sharma,49,+91 8335394456,Business Owner / Trader,Resident Indian,Home Loan - PSU Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1062,Tanmoy Bose,26,+91 8335718633,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1063,Abhishek Das,41,+91 9163735429,Corporate Executive,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1064,Amit Sen,41,+91 9163189809,Doctor / Healthcare,NRI - US/UK/Singapore,Home Loan - PSU Bank,First-time Homebuyer,Kolkata
+CLT-1065,Indranil Saha,55,+91 9836754456,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1066,Swati Banerjee,39,+91 9830823909,Business Owner / Trader,NRI - Middle East,Home Loan - Private Bank,First-time Homebuyer,Dubai
+CLT-1067,Rohan Sen,41,+91 9836110722,Corporate Executive,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1068,Priya Chakraborty,68,+91 9875788341,Retired / PSU Senior,Resident Indian,Home Loan - PSU Bank,First-time Homebuyer,Siliguri
+CLT-1069,Sayan Kandoi,26,+91 9163872828,Chartered Accountant / Lawyer,Resident Indian,Self-Funded / Full Equity,Upgrader / Luxury Buyer,Kolkata
+CLT-1070,Sourav Roy,65,+91 9831987841,Chartered Accountant / Lawyer,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Siliguri
+CLT-1071,Swati Singhania,26,+91 8335574915,Corporate Executive,Resident Indian,Self-Funded / Full Equity,Upgrader / Luxury Buyer,Kolkata
+CLT-1072,Sneha Mukherjee,34,+91 9874401729,IT / Tech Professional,Resident Indian,Home Loan - PSU Bank,Upgrader / Luxury Buyer,Howrah
+CLT-1073,Debasish Chakraborty,39,+91 9836771705,Corporate Executive,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1074,Kunal Sharma,32,+91 8335270884,Chartered Accountant / Lawyer,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1075,Tanmoy Chatterjee,42,+91 7004356498,Doctor / Healthcare,Resident Indian,Self-Funded / Full Equity,Retirement Planner,Kolkata
+CLT-1076,Payel Singhania,33,+91 9836699461,IT / Tech Professional,Resident Indian,Home Loan - PSU Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1077,Pooja Chatterjee,32,+91 9433161080,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,Real Estate Investor,Kolkata
+CLT-1078,Pooja Banerjee,50,+91 8335172526,Business Owner / Trader,Resident Indian,Self-Funded / Full Equity,Retirement Planner,Kolkata
+CLT-1079,Manoj Singhania,37,+91 7004814533,IT / Tech Professional,Resident Indian,Self-Funded / Full Equity,Upgrader / Luxury Buyer,Kolkata
+CLT-1080,Pradip Saha,29,+91 9433130509,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1081,Rohan Bhattacharya,32,+91 9875059711,IT / Tech Professional,NRI - Middle East,Home Loan - Private Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1082,Tanmoy Bose,34,+91 6290323605,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1083,Sneha Agarwal,33,+91 9836969113,Business Owner / Trader,Resident Indian,Home Loan - PSU Bank,First-time Homebuyer,Hooghly / Durgapur
+CLT-1084,Deepak Jain,44,+91 9830286631,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,Real Estate Investor,Kolkata
+CLT-1085,Debasish Mitra,25,+91 9433520744,Business Owner / Trader,Resident Indian,Home Loan - PSU Bank,First-time Homebuyer,Kolkata
+CLT-1086,Kunal Gupta,33,+91 9163352842,IT / Tech Professional,Resident Indian,Self-Funded / Full Equity,Upgrader / Luxury Buyer,Kolkata
+CLT-1087,Priya Sen,42,+91 9163095120,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1088,Ananya Agarwal,33,+91 7003717804,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1089,Subhashis Jain,43,+91 8335136247,Business Owner / Trader,Resident Indian,Home Loan - PSU Bank,First-time Homebuyer,Kolkata
+CLT-1090,Sunita Chatterjee,25,+91 6290923860,Business Owner / Trader,Resident Indian,Self-Funded / Full Equity,First-time Homebuyer,Kolkata
+CLT-1091,Pooja Kandoi,32,+91 6290338585,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,Real Estate Investor,Kolkata
+CLT-1092,Manish Dutta,43,+91 9875441770,Retired / PSU Senior,NRI - Middle East,Home Loan - PSU Bank,Real Estate Investor,Kolkata
+CLT-1093,Aparna Singhania,38,+91 8335411580,Corporate Executive,Resident Indian,Home Loan - PSU Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1094,Kunal Agarwal,25,+91 6290587527,Retired / PSU Senior,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1095,Amit Gupta,32,+91 7003085530,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1096,Priya Roy,38,+91 7004710100,Business Owner / Trader,Resident Indian,Home Loan - PSU Bank,First-time Homebuyer,Kolkata
+CLT-1097,Sneha Singhania,27,+91 7003039561,Business Owner / Trader,Resident Indian,Home Loan - PSU Bank,First-time Homebuyer,Bengaluru
+CLT-1098,Sayan Agarwal,36,+91 9875699119,Chartered Accountant / Lawyer,NRI - US/UK/Singapore,Home Loan - Private Bank,First-time Homebuyer,Mumbai / Pune
+CLT-1099,Aparna Dutta,50,+91 8334072585,Corporate Executive,Resident Indian,Self-Funded / Full Equity,First-time Homebuyer,Kolkata
+CLT-1100,Rituparna Bhattacharya,34,+91 7003681771,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Bengaluru
+CLT-1101,Abhishek Sen,42,+91 6290363359,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1102,Indranil Dutta,34,+91 9875928915,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Howrah
+CLT-1103,Sunita Jain,54,+91 6290682926,Business Owner / Trader,Resident Indian,Home Loan - PSU Bank,Retirement Planner,Hooghly / Durgapur
+CLT-1104,Abhishek Chakraborty,52,+91 9433764621,IT / Tech Professional,Resident Indian,Home Loan - PSU Bank,Upgrader / Luxury Buyer,Hooghly / Durgapur
+CLT-1105,Aparna Sen,44,+91 9875125478,Business Owner / Trader,Resident Indian,Home Loan - PSU Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1106,Abhishek Jain,43,+91 9163292250,Corporate Executive,Resident Indian,Home Loan - PSU Bank,Upgrader / Luxury Buyer,Howrah
+CLT-1107,Payel Chakraborty,47,+91 8334049734,Retired / PSU Senior,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1108,Pradip Agarwal,46,+91 9433371028,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1109,Sandip Bhattacharya,52,+91 9433941311,Doctor / Healthcare,Resident Indian,Home Loan - PSU Bank,Real Estate Investor,Kolkata
+CLT-1110,Sneha Bose,42,+91 9433569229,Chartered Accountant / Lawyer,NRI - Middle East,Home Loan - Private Bank,First-time Homebuyer,Singapore / London
+CLT-1111,Rituparna Bhattacharya,32,+91 9875217402,Chartered Accountant / Lawyer,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1112,Sneha Das,29,+91 7004736916,Doctor / Healthcare,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Bengaluru
+CLT-1113,Pooja Chatterjee,38,+91 9874458576,Business Owner / Trader,NRI - Middle East,Home Loan - PSU Bank,First-time Homebuyer,Mumbai / Pune
+CLT-1114,Aparna Ghosh,32,+91 7003316508,IT / Tech Professional,Resident Indian,Home Loan - PSU Bank,First-time Homebuyer,Kolkata
+CLT-1115,Priya Singhania,30,+91 7003124407,Retired / PSU Senior,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Singapore / London
+CLT-1116,Alok Ghosh,38,+91 6290736925,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,Real Estate Investor,Kolkata
+CLT-1117,Abhishek Singhania,25,+91 7004980437,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,Real Estate Investor,Kolkata
+CLT-1118,Sourav Singhania,38,+91 9163085384,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,Real Estate Investor,Dubai
+CLT-1119,Vikram Roy,50,+91 9874400775,Business Owner / Trader,Resident Indian,Self-Funded / Full Equity,Real Estate Investor,Bengaluru
+CLT-1120,Rohan Banerjee,38,+91 6290311843,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1121,Rajesh Mukherjee,46,+91 7004062544,Business Owner / Trader,Resident Indian,Self-Funded / Full Equity,Retirement Planner,Kolkata
+CLT-1122,Rituparna Saha,60,+91 9163400293,Retired / PSU Senior,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1123,Vikram Ghosh,45,+91 9874171818,Doctor / Healthcare,Resident Indian,Self-Funded / Full Equity,Upgrader / Luxury Buyer,Howrah
+CLT-1124,Amit Jain,42,+91 8334716536,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Siliguri
+CLT-1125,Rajesh Sen,52,+91 9433196714,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,Retirement Planner,Hooghly / Durgapur
+CLT-1126,Alok Roy,44,+91 9830675451,Retired / PSU Senior,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1127,Sneha Dutta,45,+91 9830669911,Business Owner / Trader,Resident Indian,Home Loan - PSU Bank,First-time Homebuyer,Kolkata
+CLT-1128,Abhishek Sharma,45,+91 9830977078,Corporate Executive,Resident Indian,Home Loan - PSU Bank,Real Estate Investor,Kolkata
+CLT-1129,Sourav Singhania,38,+91 9433002448,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1130,Pooja Dutta,31,+91 7004115808,Corporate Executive,Resident Indian,Home Loan - PSU Bank,Real Estate Investor,Kolkata
+CLT-1131,Shweta Gupta,25,+91 7003848315,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1132,Indranil Saha,28,+91 9433525118,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1133,Swati Chakraborty,39,+91 8334207568,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,Real Estate Investor,Bengaluru
+CLT-1134,Payel Sharma,29,+91 9874096428,Corporate Executive,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1135,Abhishek Saha,42,+91 9830002592,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Dubai
+CLT-1136,Pooja Chatterjee,31,+91 8335918249,IT / Tech Professional,Resident Indian,Self-Funded / Full Equity,Real Estate Investor,Howrah
+CLT-1137,Alok Jain,35,+91 8335154984,Retired / PSU Senior,Resident Indian,Home Loan - PSU Bank,Upgrader / Luxury Buyer,Howrah
+CLT-1138,Sanjay Sen,68,+91 9831436514,Chartered Accountant / Lawyer,Resident Indian,Home Loan - PSU Bank,First-time Homebuyer,Howrah
+CLT-1139,Vikram Kandoi,49,+91 8334648323,IT / Tech Professional,Resident Indian,Self-Funded / Full Equity,First-time Homebuyer,Howrah
+CLT-1140,Sneha Bose,52,+91 9874521343,Retired / PSU Senior,NRI - Middle East,Home Loan - Private Bank,Real Estate Investor,Bengaluru
+CLT-1141,Priya Roy,38,+91 9163279311,Corporate Executive,Resident Indian,Home Loan - PSU Bank,Upgrader / Luxury Buyer,Bengaluru
+CLT-1142,Pradip Dutta,41,+91 9830398696,Business Owner / Trader,Resident Indian,Self-Funded / Full Equity,Upgrader / Luxury Buyer,Howrah
+CLT-1143,Kunal Choudhury,37,+91 8334709973,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Singapore / London
+CLT-1144,Payel Sharma,45,+91 9433356507,Chartered Accountant / Lawyer,Resident Indian,Self-Funded / Full Equity,First-time Homebuyer,Hooghly / Durgapur
+CLT-1145,Abhishek Agarwal,44,+91 7004655458,Chartered Accountant / Lawyer,NRI - US/UK/Singapore,Home Loan - PSU Bank,First-time Homebuyer,Kolkata
+CLT-1146,Rajesh Banerjee,29,+91 7004897989,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1147,Deepak Kandoi,30,+91 8335709431,Retired / PSU Senior,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1148,Tanmoy Chakraborty,49,+91 8335236981,IT / Tech Professional,Resident Indian,Self-Funded / Full Equity,Retirement Planner,Kolkata
+CLT-1149,Kunal Chatterjee,35,+91 9836390614,Retired / PSU Senior,Resident Indian,Self-Funded / Full Equity,Upgrader / Luxury Buyer,Kolkata
+CLT-1150,Kunal Gupta,34,+91 9830210640,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,Real Estate Investor,Kolkata
+CLT-1151,Rajesh Jain,31,+91 9875426988,Business Owner / Trader,Resident Indian,Home Loan - PSU Bank,First-time Homebuyer,Kolkata
+CLT-1152,Priya Singhania,33,+91 7003126412,Doctor / Healthcare,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1153,Rituparna Chakraborty,31,+91 7004568067,Chartered Accountant / Lawyer,Resident Indian,Home Loan - Private Bank,Real Estate Investor,Dubai
+CLT-1154,Sandip Roy,46,+91 6290239596,Corporate Executive,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1155,Rohan Chakraborty,25,+91 9433740328,Business Owner / Trader,NRI - US/UK/Singapore,Home Loan - Private Bank,Real Estate Investor,Singapore / London
+CLT-1156,Priya Dutta,54,+91 8335058630,Business Owner / Trader,NRI - Middle East,Home Loan - PSU Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1157,Kunal Sharma,44,+91 6290144757,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1158,Kunal Saha,28,+91 9831259255,Chartered Accountant / Lawyer,Resident Indian,Home Loan - PSU Bank,First-time Homebuyer,Bengaluru
+CLT-1159,Kunal Bose,54,+91 9831615021,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,Real Estate Investor,Kolkata
+CLT-1160,Sourav Gupta,48,+91 8334375934,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1161,Rohan Chatterjee,42,+91 7003698607,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1162,Sourav Jain,61,+91 9433262754,IT / Tech Professional,NRI - Middle East,Home Loan - PSU Bank,First-time Homebuyer,Kolkata
+CLT-1163,Alok Agarwal,32,+91 9433770843,Business Owner / Trader,Resident Indian,Home Loan - PSU Bank,First-time Homebuyer,Bengaluru
+CLT-1164,Swati Agarwal,44,+91 9875517604,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1165,Swati Bose,29,+91 6290531306,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,Retirement Planner,Kolkata
+CLT-1166,Sneha Ghosh,36,+91 9831184188,Doctor / Healthcare,Resident Indian,Self-Funded / Full Equity,Real Estate Investor,Kolkata
+CLT-1167,Pradip Mukherjee,58,+91 9830236931,IT / Tech Professional,Resident Indian,Self-Funded / Full Equity,First-time Homebuyer,Kolkata
+CLT-1168,Pooja Bose,34,+91 8334525543,Retired / PSU Senior,Resident Indian,Self-Funded / Full Equity,First-time Homebuyer,Kolkata
+CLT-1169,Alok Agarwal,43,+91 7004095127,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1170,Rohan Jain,41,+91 7004526384,Business Owner / Trader,Resident Indian,Home Loan - PSU Bank,First-time Homebuyer,Mumbai / Pune
+CLT-1171,Tanmoy Mukherjee,32,+91 9836112131,Business Owner / Trader,Resident Indian,Home Loan - PSU Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1172,Sneha Sen,33,+91 7004818503,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1173,Kunal Singhania,28,+91 9830532285,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1174,Kunal Banerjee,56,+91 7003417413,Chartered Accountant / Lawyer,Resident Indian,Home Loan - PSU Bank,First-time Homebuyer,Kolkata
+CLT-1175,Rituparna Jain,36,+91 7003331516,Corporate Executive,Resident Indian,Home Loan - PSU Bank,First-time Homebuyer,Kolkata
+CLT-1176,Sourav Banerjee,34,+91 9836242198,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1177,Ananya Gupta,39,+91 9831178628,Doctor / Healthcare,Resident Indian,Home Loan - PSU Bank,Retirement Planner,Kolkata
+CLT-1178,Payel Sen,42,+91 9836482603,Corporate Executive,Resident Indian,Home Loan - Private Bank,Retirement Planner,Dubai
+CLT-1179,Sayan Mitra,26,+91 9433670463,Doctor / Healthcare,Resident Indian,Self-Funded / Full Equity,Upgrader / Luxury Buyer,Siliguri
+CLT-1180,Tanmoy Mukherjee,27,+91 9433356143,IT / Tech Professional,Resident Indian,Home Loan - PSU Bank,Upgrader / Luxury Buyer,Howrah
+CLT-1181,Deepak Sharma,36,+91 9836656454,IT / Tech Professional,Resident Indian,Home Loan - PSU Bank,Real Estate Investor,Kolkata
+CLT-1182,Manish Agarwal,40,+91 8334145549,Corporate Executive,Resident Indian,Self-Funded / Full Equity,Retirement Planner,Howrah
+CLT-1183,Vikram Bose,36,+91 8334976404,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Bengaluru
+CLT-1184,Tanmoy Mitra,43,+91 7004144143,Corporate Executive,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1185,Sneha Bhattacharya,25,+91 9830204364,Business Owner / Trader,Resident Indian,Home Loan - PSU Bank,Real Estate Investor,Howrah
+CLT-1186,Manish Bose,35,+91 7004313172,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,Real Estate Investor,Kolkata
+CLT-1187,Tanmoy Dutta,36,+91 7003359490,Corporate Executive,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1188,Pooja Sharma,37,+91 7003078801,IT / Tech Professional,Resident Indian,Home Loan - PSU Bank,Upgrader / Luxury Buyer,Howrah
+CLT-1189,Ananya Sen,37,+91 6290091974,IT / Tech Professional,Resident Indian,Self-Funded / Full Equity,First-time Homebuyer,Kolkata
+CLT-1190,Sandip Bhattacharya,67,+91 6290617570,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1191,Vikram Agarwal,51,+91 9830672406,Business Owner / Trader,Resident Indian,Home Loan - PSU Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1192,Sunita Saha,42,+91 9874778602,Corporate Executive,Resident Indian,Self-Funded / Full Equity,Real Estate Investor,Kolkata
+CLT-1193,Swati Sen,29,+91 8335270434,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Mumbai / Pune
+CLT-1194,Abhishek Banerjee,25,+91 8335933262,Business Owner / Trader,NRI - Middle East,Home Loan - Private Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1195,Vikram Mitra,56,+91 6290294457,Retired / PSU Senior,Resident Indian,Self-Funded / Full Equity,Upgrader / Luxury Buyer,Bengaluru
+CLT-1196,Manoj Jain,38,+91 7004507788,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1197,Priya Roy,37,+91 9831120338,IT / Tech Professional,Resident Indian,Home Loan - PSU Bank,First-time Homebuyer,Kolkata
+CLT-1198,Swati Jain,40,+91 7003896194,Doctor / Healthcare,NRI - Middle East,Home Loan - PSU Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1199,Rohan Jain,45,+91 9433715419,IT / Tech Professional,NRI - Middle East,Home Loan - PSU Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1200,Sanjay Gupta,41,+91 9830716887,Corporate Executive,Resident Indian,Home Loan - PSU Bank,Retirement Planner,Kolkata
+CLT-1201,Sneha Banerjee,42,+91 9163981533,Chartered Accountant / Lawyer,Resident Indian,Home Loan - PSU Bank,Upgrader / Luxury Buyer,Bengaluru
+CLT-1202,Abhishek Sen,28,+91 9874207429,Corporate Executive,Resident Indian,Home Loan - PSU Bank,Real Estate Investor,Kolkata
+CLT-1203,Pradip Banerjee,31,+91 8334608144,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1204,Indranil Bose,43,+91 8335766558,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1205,Debasish Dutta,36,+91 9875114312,Corporate Executive,Resident Indian,Home Loan - Private Bank,Real Estate Investor,Kolkata
+CLT-1206,Pooja Agarwal,30,+91 8334754072,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1207,Rituparna Choudhury,43,+91 9875266847,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,Real Estate Investor,Kolkata
+CLT-1208,Swati Bhattacharya,50,+91 7004970420,IT / Tech Professional,NRI - Middle East,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1209,Sanjay Mitra,39,+91 9433729189,Chartered Accountant / Lawyer,Resident Indian,Home Loan - PSU Bank,First-time Homebuyer,Howrah
+CLT-1210,Sourav Singhania,57,+91 9874618833,Doctor / Healthcare,Resident Indian,Home Loan - Private Bank,Real Estate Investor,Hooghly / Durgapur
+CLT-1211,Ananya Singhania,41,+91 9875999508,IT / Tech Professional,NRI - US/UK/Singapore,Home Loan - Private Bank,Real Estate Investor,Kolkata
+CLT-1212,Manoj Sharma,41,+91 9831483265,Retired / PSU Senior,Resident Indian,Self-Funded / Full Equity,Real Estate Investor,Kolkata
+CLT-1213,Sneha Jain,36,+91 8335249333,Business Owner / Trader,Resident Indian,Self-Funded / Full Equity,First-time Homebuyer,Kolkata
+CLT-1214,Rajesh Bhattacharya,33,+91 7004752945,Doctor / Healthcare,Resident Indian,Home Loan - PSU Bank,First-time Homebuyer,Kolkata
+CLT-1215,Amit Choudhury,35,+91 9874576495,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1216,Rajesh Jain,30,+91 9433830663,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1217,Deepak Chatterjee,27,+91 9836749633,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Howrah
+CLT-1218,Pradip Ghosh,28,+91 8335711220,Doctor / Healthcare,Resident Indian,Home Loan - Private Bank,Real Estate Investor,Hooghly / Durgapur
+CLT-1219,Subhashis Dutta,39,+91 9836579543,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1220,Kunal Singhania,48,+91 9836360601,Corporate Executive,Resident Indian,Home Loan - PSU Bank,First-time Homebuyer,Kolkata
+CLT-1221,Debasish Agarwal,34,+91 9433085005,IT / Tech Professional,Resident Indian,Self-Funded / Full Equity,Upgrader / Luxury Buyer,Kolkata
+CLT-1222,Sourav Mitra,27,+91 9433356894,Business Owner / Trader,NRI - US/UK/Singapore,Home Loan - Private Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1223,Sanjay Roy,27,+91 7003391205,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Hooghly / Durgapur
+CLT-1224,Sanjay Sharma,28,+91 9875024292,Retired / PSU Senior,Resident Indian,Home Loan - PSU Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1225,Shweta Mitra,42,+91 7004244304,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,Real Estate Investor,Hooghly / Durgapur
+CLT-1226,Sourav Gupta,28,+91 7004435936,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1227,Amit Saha,54,+91 8334120783,IT / Tech Professional,NRI - Middle East,Self-Funded / Full Equity,First-time Homebuyer,Hooghly / Durgapur
+CLT-1228,Swati Chakraborty,36,+91 9875858378,Business Owner / Trader,Resident Indian,Home Loan - PSU Bank,Upgrader / Luxury Buyer,Howrah
+CLT-1229,Vikram Gupta,53,+91 9433479562,Doctor / Healthcare,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1230,Sourav Mukherjee,31,+91 8334795985,Retired / PSU Senior,Resident Indian,Self-Funded / Full Equity,First-time Homebuyer,Bengaluru
+CLT-1231,Subhashis Gupta,26,+91 6290837319,Chartered Accountant / Lawyer,Resident Indian,Home Loan - Private Bank,Retirement Planner,Siliguri
+CLT-1232,Kunal Chatterjee,32,+91 9163843106,IT / Tech Professional,Resident Indian,Self-Funded / Full Equity,Upgrader / Luxury Buyer,Dubai
+CLT-1233,Sayan Sharma,56,+91 9875173764,Chartered Accountant / Lawyer,Resident Indian,Self-Funded / Full Equity,First-time Homebuyer,Kolkata
+CLT-1234,Sourav Bose,44,+91 7004978494,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Hooghly / Durgapur
+CLT-1235,Manoj Jain,64,+91 9831426947,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1236,Sanjay Kandoi,26,+91 9830228488,Business Owner / Trader,NRI - US/UK/Singapore,Self-Funded / Full Equity,Upgrader / Luxury Buyer,Kolkata
+CLT-1237,Sunita Bhattacharya,42,+91 9830143986,Business Owner / Trader,Resident Indian,Self-Funded / Full Equity,First-time Homebuyer,Kolkata
+CLT-1238,Ananya Gupta,34,+91 9875600719,Business Owner / Trader,NRI - US/UK/Singapore,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1239,Pooja Jain,38,+91 9163865001,Corporate Executive,Resident Indian,Home Loan - PSU Bank,First-time Homebuyer,Siliguri
+CLT-1240,Kunal Choudhury,31,+91 9875510944,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1241,Arindam Bhattacharya,55,+91 9831581912,IT / Tech Professional,Resident Indian,Self-Funded / Full Equity,Upgrader / Luxury Buyer,Bengaluru
+CLT-1242,Vikram Roy,54,+91 8334577592,Retired / PSU Senior,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1243,Abhishek Banerjee,49,+91 9836064393,IT / Tech Professional,NRI - Middle East,Home Loan - Private Bank,Upgrader / Luxury Buyer,Howrah
+CLT-1244,Payel Dutta,25,+91 9433577453,Chartered Accountant / Lawyer,Resident Indian,Self-Funded / Full Equity,First-time Homebuyer,Singapore / London
+CLT-1245,Arindam Chakraborty,26,+91 6290879901,IT / Tech Professional,Resident Indian,Home Loan - PSU Bank,Real Estate Investor,Kolkata
+CLT-1246,Alok Chakraborty,36,+91 7003727093,Business Owner / Trader,Resident Indian,Self-Funded / Full Equity,Retirement Planner,Dubai
+CLT-1247,Manish Bose,29,+91 9836563681,IT / Tech Professional,Resident Indian,Home Loan - PSU Bank,First-time Homebuyer,Kolkata
+CLT-1248,Sanjay Singhania,29,+91 9163242797,Corporate Executive,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1249,Shweta Bhattacharya,52,+91 8335834476,Corporate Executive,Resident Indian,Home Loan - Private Bank,Retirement Planner,Hooghly / Durgapur
+CLT-1250,Sandip Dutta,33,+91 7003719351,Business Owner / Trader,NRI - Middle East,Home Loan - PSU Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1251,Vikram Jain,33,+91 8334221750,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1252,Priya Mitra,27,+91 6290067443,IT / Tech Professional,Resident Indian,Self-Funded / Full Equity,Upgrader / Luxury Buyer,Kolkata
+CLT-1253,Shweta Ghosh,48,+91 9875528606,Chartered Accountant / Lawyer,Resident Indian,Home Loan - PSU Bank,Upgrader / Luxury Buyer,Bengaluru
+CLT-1254,Rohan Gupta,48,+91 9874413596,Corporate Executive,Resident Indian,Home Loan - PSU Bank,Retirement Planner,Mumbai / Pune
+CLT-1255,Abhishek Sharma,28,+91 9163482038,IT / Tech Professional,Resident Indian,Self-Funded / Full Equity,First-time Homebuyer,Kolkata
+CLT-1256,Manoj Agarwal,43,+91 9433194283,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1257,Abhishek Ghosh,41,+91 9875152818,Chartered Accountant / Lawyer,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Siliguri
+CLT-1258,Sandip Chakraborty,53,+91 9874715294,IT / Tech Professional,Resident Indian,Self-Funded / Full Equity,Upgrader / Luxury Buyer,Kolkata
+CLT-1259,Indranil Gupta,36,+91 6290790423,IT / Tech Professional,Resident Indian,Home Loan - PSU Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1260,Tanmoy Agarwal,43,+91 9831821986,IT / Tech Professional,NRI - US/UK/Singapore,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1261,Arindam Sen,49,+91 9875042031,Retired / PSU Senior,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Bengaluru
+CLT-1262,Debasish Chakraborty,36,+91 9831277658,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1263,Kunal Mitra,43,+91 9433076623,Chartered Accountant / Lawyer,Resident Indian,Home Loan - PSU Bank,First-time Homebuyer,Kolkata
+CLT-1264,Sunita Bhattacharya,28,+91 7004854284,Business Owner / Trader,Resident Indian,Home Loan - PSU Bank,First-time Homebuyer,Kolkata
+CLT-1265,Rituparna Bose,30,+91 9874330682,IT / Tech Professional,Resident Indian,Home Loan - PSU Bank,Real Estate Investor,Kolkata
+CLT-1266,Sanjay Sharma,32,+91 6290120561,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1267,Payel Jain,59,+91 8335534722,Chartered Accountant / Lawyer,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Hooghly / Durgapur
+CLT-1268,Payel Jain,38,+91 9163308779,Doctor / Healthcare,Resident Indian,Home Loan - PSU Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1269,Abhishek Roy,33,+91 9875658222,IT / Tech Professional,Resident Indian,Self-Funded / Full Equity,First-time Homebuyer,Kolkata
+CLT-1270,Kunal Bose,58,+91 7004283686,IT / Tech Professional,Resident Indian,Self-Funded / Full Equity,Real Estate Investor,Kolkata
+CLT-1271,Alok Roy,64,+91 7003237543,Corporate Executive,Resident Indian,Home Loan - Private Bank,Real Estate Investor,Mumbai / Pune
+CLT-1272,Manoj Bhattacharya,47,+91 8335080738,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Howrah
+CLT-1273,Subhashis Agarwal,26,+91 9163428833,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,Real Estate Investor,Dubai
+CLT-1274,Sanjay Roy,47,+91 6290718587,IT / Tech Professional,Resident Indian,Self-Funded / Full Equity,First-time Homebuyer,Kolkata
+CLT-1275,Pradip Bhattacharya,30,+91 8334021444,Corporate Executive,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1276,Manoj Jain,48,+91 9433420488,Business Owner / Trader,Resident Indian,Home Loan - PSU Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1277,Indranil Choudhury,33,+91 9433201707,Corporate Executive,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Dubai
+CLT-1278,Sandip Das,28,+91 8334758293,Corporate Executive,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1279,Manoj Chatterjee,36,+91 9875742538,Business Owner / Trader,Resident Indian,Home Loan - PSU Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1280,Sourav Banerjee,39,+91 9836366352,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Bengaluru
+CLT-1281,Manish Ghosh,36,+91 9875171680,IT / Tech Professional,Resident Indian,Self-Funded / Full Equity,Upgrader / Luxury Buyer,Kolkata
+CLT-1282,Alok Ghosh,50,+91 8335655581,Business Owner / Trader,Resident Indian,Home Loan - PSU Bank,First-time Homebuyer,Kolkata
+CLT-1283,Swati Mitra,49,+91 9830597290,IT / Tech Professional,Resident Indian,Self-Funded / Full Equity,Real Estate Investor,Kolkata
+CLT-1284,Deepak Mukherjee,53,+91 7003027237,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Siliguri
+CLT-1285,Priya Saha,53,+91 9830500730,Retired / PSU Senior,Resident Indian,Home Loan - PSU Bank,First-time Homebuyer,Hooghly / Durgapur
+CLT-1286,Subhashis Chakraborty,42,+91 7004644095,Doctor / Healthcare,Resident Indian,Self-Funded / Full Equity,Upgrader / Luxury Buyer,Kolkata
+CLT-1287,Sunita Sen,48,+91 7003874080,IT / Tech Professional,Resident Indian,Self-Funded / Full Equity,First-time Homebuyer,Singapore / London
+CLT-1288,Amit Banerjee,25,+91 8335426686,Business Owner / Trader,Resident Indian,Self-Funded / Full Equity,First-time Homebuyer,Hooghly / Durgapur
+CLT-1289,Rituparna Bose,46,+91 9163207277,Doctor / Healthcare,Resident Indian,Self-Funded / Full Equity,First-time Homebuyer,Singapore / London
+CLT-1290,Indranil Sharma,35,+91 9874096947,Retired / PSU Senior,NRI - US/UK/Singapore,Home Loan - PSU Bank,First-time Homebuyer,Howrah
+CLT-1291,Debasish Banerjee,27,+91 7003660311,Doctor / Healthcare,Resident Indian,Home Loan - Private Bank,Retirement Planner,Kolkata
+CLT-1292,Sneha Mitra,51,+91 9831303142,IT / Tech Professional,Resident Indian,Self-Funded / Full Equity,Real Estate Investor,Howrah
+CLT-1293,Sneha Chatterjee,52,+91 6290730092,Chartered Accountant / Lawyer,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1294,Amit Mukherjee,30,+91 7003618912,IT / Tech Professional,Resident Indian,Home Loan - PSU Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1295,Aparna Singhania,51,+91 9163912588,Business Owner / Trader,NRI - US/UK/Singapore,Home Loan - PSU Bank,First-time Homebuyer,Howrah
+CLT-1296,Sourav Mukherjee,41,+91 8334235415,IT / Tech Professional,Resident Indian,Self-Funded / Full Equity,First-time Homebuyer,Siliguri
+CLT-1297,Arindam Mukherjee,38,+91 9836710820,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1298,Rituparna Mitra,61,+91 8334944086,Chartered Accountant / Lawyer,Resident Indian,Home Loan - PSU Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1299,Amit Sen,43,+91 8335854513,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Bengaluru
+CLT-1300,Rohan Mukherjee,37,+91 9836684591,Doctor / Healthcare,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1301,Pooja Kandoi,40,+91 9836286798,Retired / PSU Senior,Resident Indian,Home Loan - PSU Bank,Real Estate Investor,Singapore / London
+CLT-1302,Rituparna Das,25,+91 9875307617,Doctor / Healthcare,Resident Indian,Self-Funded / Full Equity,First-time Homebuyer,Howrah
+CLT-1303,Abhishek Bhattacharya,25,+91 6290463470,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1304,Debasish Das,29,+91 9830329120,Corporate Executive,Resident Indian,Self-Funded / Full Equity,Real Estate Investor,Howrah
+CLT-1305,Rituparna Das,67,+91 9830547137,Corporate Executive,Resident Indian,Self-Funded / Full Equity,First-time Homebuyer,Kolkata
+CLT-1306,Pradip Gupta,48,+91 6290503014,Business Owner / Trader,Resident Indian,Self-Funded / Full Equity,Upgrader / Luxury Buyer,Kolkata
+CLT-1307,Abhishek Das,49,+91 8335723959,Corporate Executive,Resident Indian,Self-Funded / Full Equity,Upgrader / Luxury Buyer,Kolkata
+CLT-1308,Swati Dutta,27,+91 9836154949,Business Owner / Trader,Resident Indian,Home Loan - PSU Bank,Real Estate Investor,Kolkata
+CLT-1309,Rohan Bose,36,+91 9874942653,Doctor / Healthcare,Resident Indian,Home Loan - PSU Bank,First-time Homebuyer,Kolkata
+CLT-1310,Sandip Sharma,56,+91 9831803053,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,Retirement Planner,Kolkata
+CLT-1311,Pooja Sen,50,+91 9874480154,IT / Tech Professional,Resident Indian,Home Loan - PSU Bank,Real Estate Investor,Kolkata
+CLT-1312,Vikram Banerjee,41,+91 9163622912,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1313,Alok Sharma,38,+91 7004044632,Doctor / Healthcare,Resident Indian,Self-Funded / Full Equity,Real Estate Investor,Kolkata
+CLT-1314,Ananya Singhania,33,+91 9830721320,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,Real Estate Investor,Kolkata
+CLT-1315,Alok Bose,50,+91 9836175879,Business Owner / Trader,Resident Indian,Home Loan - PSU Bank,First-time Homebuyer,Kolkata
+CLT-1316,Rituparna Sharma,43,+91 9836464740,Business Owner / Trader,Resident Indian,Self-Funded / Full Equity,Upgrader / Luxury Buyer,Kolkata
+CLT-1317,Sanjay Banerjee,46,+91 9874352415,Retired / PSU Senior,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1318,Kunal Jain,29,+91 6290545640,Corporate Executive,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1319,Priya Chakraborty,27,+91 8335389502,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1320,Ananya Chatterjee,36,+91 9836935693,Corporate Executive,Resident Indian,Home Loan - PSU Bank,First-time Homebuyer,Kolkata
+CLT-1321,Aparna Das,39,+91 9875076821,Chartered Accountant / Lawyer,Resident Indian,Home Loan - Private Bank,Real Estate Investor,Kolkata
+CLT-1322,Sanjay Dutta,50,+91 9830241236,Corporate Executive,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1323,Rajesh Singhania,31,+91 9836873000,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Bengaluru
+CLT-1324,Subhashis Mukherjee,25,+91 9830725246,Business Owner / Trader,Resident Indian,Home Loan - PSU Bank,First-time Homebuyer,Kolkata
+CLT-1325,Debasish Agarwal,48,+91 9831552599,Business Owner / Trader,Resident Indian,Home Loan - PSU Bank,First-time Homebuyer,Kolkata
+CLT-1326,Subhashis Banerjee,37,+91 9874187278,Business Owner / Trader,Resident Indian,Home Loan - PSU Bank,First-time Homebuyer,Hooghly / Durgapur
+CLT-1327,Swati Mitra,33,+91 9836217907,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Hooghly / Durgapur
+CLT-1328,Pradip Singhania,34,+91 8334620384,Doctor / Healthcare,Resident Indian,Self-Funded / Full Equity,Upgrader / Luxury Buyer,Kolkata
+CLT-1329,Subhashis Singhania,30,+91 9830477480,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,Retirement Planner,Kolkata
+CLT-1330,Payel Gupta,34,+91 9433217681,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1331,Shweta Roy,48,+91 9433527212,IT / Tech Professional,NRI - US/UK/Singapore,Home Loan - Private Bank,Real Estate Investor,Kolkata
+CLT-1332,Sayan Das,63,+91 9163517061,IT / Tech Professional,NRI - US/UK/Singapore,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1333,Subhashis Chakraborty,32,+91 7004511971,Business Owner / Trader,Resident Indian,Home Loan - PSU Bank,Real Estate Investor,Kolkata
+CLT-1334,Vikram Chatterjee,26,+91 8334276765,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Dubai
+CLT-1335,Ananya Bhattacharya,30,+91 8334460084,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1336,Manish Singhania,42,+91 9874242885,IT / Tech Professional,Resident Indian,Home Loan - PSU Bank,Upgrader / Luxury Buyer,Howrah
+CLT-1337,Rohan Chakraborty,37,+91 9830669937,Business Owner / Trader,Resident Indian,Self-Funded / Full Equity,Real Estate Investor,Howrah
+CLT-1338,Kunal Jain,55,+91 9875331134,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,Real Estate Investor,Kolkata
+CLT-1339,Rituparna Agarwal,57,+91 8335536716,Retired / PSU Senior,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1340,Arindam Bhattacharya,34,+91 9831171808,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1341,Priya Singhania,46,+91 9830991550,Retired / PSU Senior,Resident Indian,Self-Funded / Full Equity,Upgrader / Luxury Buyer,Kolkata
+CLT-1342,Kunal Mukherjee,32,+91 8334717854,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,Real Estate Investor,Bengaluru
+CLT-1343,Manish Sen,25,+91 6290880281,IT / Tech Professional,NRI - US/UK/Singapore,Home Loan - Private Bank,Upgrader / Luxury Buyer,Hooghly / Durgapur
+CLT-1344,Aparna Saha,54,+91 6290331220,Business Owner / Trader,Resident Indian,Home Loan - PSU Bank,Real Estate Investor,Kolkata
+CLT-1345,Debasish Jain,66,+91 9875724096,IT / Tech Professional,NRI - US/UK/Singapore,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1346,Subhashis Chakraborty,41,+91 7004087696,IT / Tech Professional,Resident Indian,Home Loan - PSU Bank,Upgrader / Luxury Buyer,Hooghly / Durgapur
+CLT-1347,Subhashis Mukherjee,42,+91 9874440703,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1348,Pooja Saha,34,+91 7003843224,IT / Tech Professional,Resident Indian,Self-Funded / Full Equity,First-time Homebuyer,Dubai
+CLT-1349,Payel Sen,31,+91 7004045682,IT / Tech Professional,Resident Indian,Home Loan - PSU Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1350,Sourav Sharma,45,+91 9831286814,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1351,Arindam Ghosh,38,+91 9433188557,IT / Tech Professional,Resident Indian,Self-Funded / Full Equity,Upgrader / Luxury Buyer,Kolkata
+CLT-1352,Deepak Singhania,37,+91 9875036187,Chartered Accountant / Lawyer,Resident Indian,Self-Funded / Full Equity,Upgrader / Luxury Buyer,Kolkata
+CLT-1353,Priya Gupta,44,+91 8335631254,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1354,Payel Dutta,32,+91 6290755034,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1355,Sandip Singhania,34,+91 6290280559,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Howrah
+CLT-1356,Arindam Choudhury,42,+91 9874494571,IT / Tech Professional,NRI - Middle East,Home Loan - Private Bank,Retirement Planner,Siliguri
+CLT-1357,Pradip Bose,44,+91 9875039282,Chartered Accountant / Lawyer,Resident Indian,Self-Funded / Full Equity,Retirement Planner,Kolkata
+CLT-1358,Pooja Kandoi,59,+91 9875053783,Corporate Executive,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Mumbai / Pune
+CLT-1359,Deepak Roy,28,+91 7004950360,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1360,Subhashis Jain,56,+91 8335954981,IT / Tech Professional,Resident Indian,Home Loan - PSU Bank,Retirement Planner,Kolkata
+CLT-1361,Aparna Kandoi,43,+91 9874564806,Chartered Accountant / Lawyer,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Hooghly / Durgapur
+CLT-1362,Sneha Ghosh,48,+91 7004638436,Business Owner / Trader,Resident Indian,Self-Funded / Full Equity,First-time Homebuyer,Howrah
+CLT-1363,Pradip Banerjee,52,+91 9433287068,Corporate Executive,Resident Indian,Home Loan - Private Bank,Retirement Planner,Kolkata
+CLT-1364,Debasish Sen,37,+91 8335753728,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,Real Estate Investor,Kolkata
+CLT-1365,Debasish Sharma,26,+91 9831169397,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,Real Estate Investor,Kolkata
+CLT-1366,Rajesh Sen,31,+91 7003647315,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1367,Alok Agarwal,41,+91 7003096989,IT / Tech Professional,Resident Indian,Self-Funded / Full Equity,Upgrader / Luxury Buyer,Howrah
+CLT-1368,Sunita Kandoi,48,+91 7003924773,Business Owner / Trader,NRI - US/UK/Singapore,Home Loan - Private Bank,First-time Homebuyer,Hooghly / Durgapur
+CLT-1369,Shweta Das,33,+91 6290003575,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,Real Estate Investor,Kolkata
+CLT-1370,Sunita Agarwal,34,+91 6290881901,IT / Tech Professional,Resident Indian,Self-Funded / Full Equity,Real Estate Investor,Kolkata
+CLT-1371,Pradip Dutta,51,+91 9874338750,Doctor / Healthcare,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1372,Sneha Chatterjee,45,+91 9831519445,Business Owner / Trader,Resident Indian,Home Loan - PSU Bank,Upgrader / Luxury Buyer,Singapore / London
+CLT-1373,Arindam Chakraborty,45,+91 9875519257,Corporate Executive,Resident Indian,Home Loan - PSU Bank,Real Estate Investor,Kolkata
+CLT-1374,Tanmoy Agarwal,41,+91 6290001583,Chartered Accountant / Lawyer,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Singapore / London
+CLT-1375,Rohan Dutta,46,+91 9836798481,IT / Tech Professional,Resident Indian,Self-Funded / Full Equity,Retirement Planner,Kolkata
+CLT-1376,Aparna Jain,28,+91 9836665519,Corporate Executive,Resident Indian,Self-Funded / Full Equity,Upgrader / Luxury Buyer,Kolkata
+CLT-1377,Manoj Banerjee,65,+91 9875321041,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1378,Pooja Choudhury,41,+91 9831679730,IT / Tech Professional,Resident Indian,Home Loan - PSU Bank,Real Estate Investor,Kolkata
+CLT-1379,Kunal Saha,41,+91 9163603715,IT / Tech Professional,NRI - US/UK/Singapore,Home Loan - PSU Bank,First-time Homebuyer,Howrah
+CLT-1380,Sneha Kandoi,40,+91 9875849349,Business Owner / Trader,Resident Indian,Self-Funded / Full Equity,Upgrader / Luxury Buyer,Kolkata
+CLT-1381,Rajesh Choudhury,36,+91 9163479716,IT / Tech Professional,Resident Indian,Self-Funded / Full Equity,First-time Homebuyer,Hooghly / Durgapur
+CLT-1382,Payel Chatterjee,43,+91 8335548293,Business Owner / Trader,NRI - US/UK/Singapore,Self-Funded / Full Equity,First-time Homebuyer,Bengaluru
+CLT-1383,Shweta Bhattacharya,29,+91 7003576120,Corporate Executive,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Hooghly / Durgapur
+CLT-1384,Aparna Agarwal,29,+91 7003602334,IT / Tech Professional,Resident Indian,Self-Funded / Full Equity,First-time Homebuyer,Kolkata
+CLT-1385,Manoj Roy,31,+91 9836206901,Doctor / Healthcare,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1386,Debasish Agarwal,39,+91 9433341301,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,Real Estate Investor,Singapore / London
+CLT-1387,Deepak Ghosh,30,+91 9830993369,Business Owner / Trader,Resident Indian,Self-Funded / Full Equity,Retirement Planner,Kolkata
+CLT-1388,Rituparna Singhania,49,+91 9163884900,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1389,Tanmoy Sharma,58,+91 9875178347,IT / Tech Professional,Resident Indian,Home Loan - PSU Bank,First-time Homebuyer,Dubai
+CLT-1390,Aparna Chatterjee,42,+91 9836429226,IT / Tech Professional,Resident Indian,Home Loan - PSU Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1391,Sandip Bose,32,+91 8334697443,Business Owner / Trader,NRI - Middle East,Self-Funded / Full Equity,Real Estate Investor,Kolkata
+CLT-1392,Subhashis Roy,49,+91 8334931378,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1393,Rituparna Gupta,26,+91 9836683924,IT / Tech Professional,NRI - Middle East,Home Loan - Private Bank,First-time Homebuyer,Siliguri
+CLT-1394,Rohan Bhattacharya,45,+91 9830277317,Corporate Executive,Resident Indian,Home Loan - Private Bank,Real Estate Investor,Kolkata
+CLT-1395,Manoj Mitra,38,+91 8335932180,IT / Tech Professional,Resident Indian,Home Loan - PSU Bank,First-time Homebuyer,Kolkata
+CLT-1396,Aparna Sen,25,+91 8334473644,Retired / PSU Senior,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1397,Manish Jain,32,+91 7003885548,IT / Tech Professional,Resident Indian,Home Loan - PSU Bank,First-time Homebuyer,Hooghly / Durgapur
+CLT-1398,Tanmoy Choudhury,48,+91 7004766543,Doctor / Healthcare,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1399,Swati Bhattacharya,67,+91 9836253523,Corporate Executive,Resident Indian,Home Loan - PSU Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1400,Vikram Roy,34,+91 7003469148,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1401,Alok Bhattacharya,62,+91 9163285367,Corporate Executive,Resident Indian,Home Loan - PSU Bank,Real Estate Investor,Howrah
+CLT-1402,Manish Bhattacharya,65,+91 9875454706,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Siliguri
+CLT-1403,Swati Ghosh,50,+91 7004918095,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1404,Sunita Mitra,34,+91 7003033844,IT / Tech Professional,Resident Indian,Home Loan - PSU Bank,First-time Homebuyer,Kolkata
+CLT-1405,Alok Mukherjee,40,+91 9875008230,Business Owner / Trader,Resident Indian,Self-Funded / Full Equity,First-time Homebuyer,Hooghly / Durgapur
+CLT-1406,Debasish Dutta,52,+91 7003717650,Corporate Executive,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1407,Pooja Banerjee,64,+91 8334968018,IT / Tech Professional,Resident Indian,Home Loan - PSU Bank,Real Estate Investor,Kolkata
+CLT-1408,Shweta Mukherjee,67,+91 7003553342,IT / Tech Professional,Resident Indian,Self-Funded / Full Equity,Upgrader / Luxury Buyer,Kolkata
+CLT-1409,Sourav Bose,40,+91 9830060029,IT / Tech Professional,Resident Indian,Self-Funded / Full Equity,Real Estate Investor,Singapore / London
+CLT-1410,Manish Choudhury,25,+91 9433310232,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1411,Sandip Singhania,65,+91 8335901637,Business Owner / Trader,Resident Indian,Home Loan - PSU Bank,First-time Homebuyer,Kolkata
+CLT-1412,Priya Kandoi,34,+91 9163258007,Corporate Executive,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Singapore / London
+CLT-1413,Sunita Ghosh,36,+91 9836404572,IT / Tech Professional,Resident Indian,Home Loan - PSU Bank,First-time Homebuyer,Kolkata
+CLT-1414,Priya Roy,47,+91 9836983361,IT / Tech Professional,Resident Indian,Self-Funded / Full Equity,First-time Homebuyer,Kolkata
+CLT-1415,Sayan Das,41,+91 8335528476,Corporate Executive,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1416,Vikram Chatterjee,44,+91 8335621622,IT / Tech Professional,Resident Indian,Home Loan - PSU Bank,Retirement Planner,Kolkata
+CLT-1417,Ananya Jain,63,+91 9831370044,IT / Tech Professional,Resident Indian,Home Loan - PSU Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1418,Shweta Chatterjee,40,+91 9163050484,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1419,Payel Bhattacharya,25,+91 9875701825,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1420,Payel Bose,52,+91 9874163035,IT / Tech Professional,Resident Indian,Home Loan - PSU Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1421,Alok Sharma,40,+91 8334662573,IT / Tech Professional,Resident Indian,Self-Funded / Full Equity,First-time Homebuyer,Siliguri
+CLT-1422,Vikram Sen,61,+91 8335198879,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Howrah
+CLT-1423,Deepak Jain,31,+91 7004015948,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1424,Deepak Das,27,+91 9874193800,Corporate Executive,Resident Indian,Home Loan - Private Bank,Real Estate Investor,Howrah
+CLT-1425,Swati Banerjee,34,+91 6290629182,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Howrah
+CLT-1426,Tanmoy Banerjee,38,+91 9831795596,IT / Tech Professional,NRI - US/UK/Singapore,Self-Funded / Full Equity,Real Estate Investor,Siliguri
+CLT-1427,Payel Sharma,50,+91 8334538532,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,Retirement Planner,Kolkata
+CLT-1428,Rituparna Roy,41,+91 9433214152,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,Real Estate Investor,Mumbai / Pune
+CLT-1429,Rajesh Das,33,+91 9875980583,Doctor / Healthcare,Resident Indian,Self-Funded / Full Equity,Upgrader / Luxury Buyer,Siliguri
+CLT-1430,Rohan Bhattacharya,40,+91 9163130298,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Hooghly / Durgapur
+CLT-1431,Tanmoy Sharma,25,+91 7004452475,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,Retirement Planner,Kolkata
+CLT-1432,Arindam Mukherjee,39,+91 9433180036,Corporate Executive,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1433,Vikram Choudhury,50,+91 9830832093,Doctor / Healthcare,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1434,Sayan Roy,45,+91 7003955091,Business Owner / Trader,Resident Indian,Self-Funded / Full Equity,Real Estate Investor,Kolkata
+CLT-1435,Arindam Chakraborty,34,+91 9163512348,Business Owner / Trader,Resident Indian,Self-Funded / Full Equity,Real Estate Investor,Kolkata
+CLT-1436,Sneha Sen,40,+91 6290389270,Business Owner / Trader,Resident Indian,Self-Funded / Full Equity,Upgrader / Luxury Buyer,Siliguri
+CLT-1437,Arindam Kandoi,42,+91 9163889137,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1438,Rituparna Mitra,28,+91 8334046308,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Howrah
+CLT-1439,Priya Banerjee,25,+91 9874171290,Business Owner / Trader,Resident Indian,Self-Funded / Full Equity,First-time Homebuyer,Kolkata
+CLT-1440,Manish Bhattacharya,29,+91 9163169152,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1441,Aparna Jain,42,+91 9433729506,Business Owner / Trader,NRI - US/UK/Singapore,Home Loan - Private Bank,Upgrader / Luxury Buyer,Bengaluru
+CLT-1442,Debasish Roy,45,+91 8335729085,Corporate Executive,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1443,Abhishek Kandoi,65,+91 9163860054,Corporate Executive,Resident Indian,Self-Funded / Full Equity,First-time Homebuyer,Singapore / London
+CLT-1444,Alok Ghosh,30,+91 7003174195,Corporate Executive,Resident Indian,Home Loan - PSU Bank,Retirement Planner,Hooghly / Durgapur
+CLT-1445,Shweta Singhania,50,+91 7004731411,Corporate Executive,Resident Indian,Self-Funded / Full Equity,First-time Homebuyer,Howrah
+CLT-1446,Sanjay Das,39,+91 9875983565,Doctor / Healthcare,Resident Indian,Self-Funded / Full Equity,Upgrader / Luxury Buyer,Kolkata
+CLT-1447,Sneha Ghosh,37,+91 8335306251,IT / Tech Professional,Resident Indian,Self-Funded / Full Equity,Upgrader / Luxury Buyer,Kolkata
+CLT-1448,Shweta Dutta,28,+91 7003055440,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1449,Rohan Bhattacharya,55,+91 7004416232,Business Owner / Trader,NRI - US/UK/Singapore,Home Loan - Private Bank,Upgrader / Luxury Buyer,Singapore / London
+CLT-1450,Sunita Roy,34,+91 9836340379,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1451,Payel Mitra,27,+91 8334849378,IT / Tech Professional,NRI - Middle East,Home Loan - Private Bank,Real Estate Investor,Bengaluru
+CLT-1452,Sneha Chatterjee,55,+91 8334643909,Business Owner / Trader,Resident Indian,Home Loan - PSU Bank,Upgrader / Luxury Buyer,Hooghly / Durgapur
+CLT-1453,Kunal Ghosh,36,+91 7004600485,Corporate Executive,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1454,Sayan Das,32,+91 9836265854,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1455,Tanmoy Bhattacharya,50,+91 7004606285,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Howrah
+CLT-1456,Sanjay Dutta,39,+91 7003463606,IT / Tech Professional,Resident Indian,Self-Funded / Full Equity,Real Estate Investor,Howrah
+CLT-1457,Pradip Jain,43,+91 8335414515,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Dubai
+CLT-1458,Alok Sen,42,+91 9875009299,Corporate Executive,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Siliguri
+CLT-1459,Indranil Gupta,26,+91 6290231896,Business Owner / Trader,Resident Indian,Home Loan - PSU Bank,Real Estate Investor,Hooghly / Durgapur
+CLT-1460,Arindam Sen,46,+91 8334525778,Corporate Executive,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1461,Aparna Sen,39,+91 9830022979,Chartered Accountant / Lawyer,Resident Indian,Home Loan - PSU Bank,Real Estate Investor,Hooghly / Durgapur
+CLT-1462,Deepak Gupta,53,+91 9830112501,IT / Tech Professional,NRI - Middle East,Self-Funded / Full Equity,Real Estate Investor,Bengaluru
+CLT-1463,Pradip Banerjee,37,+91 9830467906,IT / Tech Professional,Resident Indian,Self-Funded / Full Equity,First-time Homebuyer,Howrah
+CLT-1464,Abhishek Roy,27,+91 9874902690,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Dubai
+CLT-1465,Pradip Bose,36,+91 8334400082,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1466,Manoj Choudhury,36,+91 9874985877,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Mumbai / Pune
+CLT-1467,Rajesh Roy,38,+91 9830858225,IT / Tech Professional,Resident Indian,Home Loan - PSU Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1468,Deepak Mitra,40,+91 7003622182,Chartered Accountant / Lawyer,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1469,Rajesh Bose,38,+91 9163487121,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,Retirement Planner,Kolkata
+CLT-1470,Pradip Choudhury,25,+91 8335558733,Chartered Accountant / Lawyer,Resident Indian,Self-Funded / Full Equity,Upgrader / Luxury Buyer,Kolkata
+CLT-1471,Payel Das,25,+91 7003011539,Business Owner / Trader,Resident Indian,Self-Funded / Full Equity,First-time Homebuyer,Kolkata
+CLT-1472,Aparna Choudhury,43,+91 9836225763,Doctor / Healthcare,Resident Indian,Home Loan - Private Bank,Real Estate Investor,Kolkata
+CLT-1473,Pradip Jain,55,+91 9163391081,Doctor / Healthcare,NRI - US/UK/Singapore,Home Loan - PSU Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1474,Kunal Chatterjee,37,+91 8335837899,IT / Tech Professional,NRI - Middle East,Home Loan - PSU Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1475,Aparna Mitra,27,+91 9874693024,Business Owner / Trader,Resident Indian,Home Loan - PSU Bank,Real Estate Investor,Bengaluru
+CLT-1476,Shweta Saha,26,+91 9836685906,Chartered Accountant / Lawyer,NRI - Middle East,Home Loan - Private Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1477,Sneha Mukherjee,27,+91 9836493944,IT / Tech Professional,Resident Indian,Home Loan - PSU Bank,Upgrader / Luxury Buyer,Dubai
+CLT-1478,Indranil Gupta,31,+91 9875995778,IT / Tech Professional,NRI - US/UK/Singapore,Self-Funded / Full Equity,Real Estate Investor,Mumbai / Pune
+CLT-1479,Manish Gupta,36,+91 8335190911,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1480,Vikram Mitra,45,+91 6290296105,Business Owner / Trader,NRI - US/UK/Singapore,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1481,Arindam Dutta,32,+91 7003252049,Corporate Executive,Resident Indian,Home Loan - Private Bank,Real Estate Investor,Kolkata
+CLT-1482,Subhashis Sharma,34,+91 9163365964,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Bengaluru
+CLT-1483,Manoj Chatterjee,55,+91 9433665739,Corporate Executive,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Hooghly / Durgapur
+CLT-1484,Rituparna Mukherjee,34,+91 9874307045,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,Retirement Planner,Kolkata
+CLT-1485,Arindam Roy,26,+91 9875424715,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Singapore / London
+CLT-1486,Alok Jain,27,+91 7003777675,IT / Tech Professional,Resident Indian,Home Loan - PSU Bank,Upgrader / Luxury Buyer,Dubai
+CLT-1487,Tanmoy Choudhury,44,+91 9831170553,Corporate Executive,Resident Indian,Home Loan - PSU Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1488,Sanjay Choudhury,31,+91 6290922023,Corporate Executive,Resident Indian,Home Loan - Private Bank,Real Estate Investor,Bengaluru
+CLT-1489,Alok Chakraborty,39,+91 9163425425,Corporate Executive,Resident Indian,Self-Funded / Full Equity,First-time Homebuyer,Dubai
+CLT-1490,Rohan Sharma,45,+91 9875710369,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1491,Kunal Chatterjee,50,+91 9836244928,Corporate Executive,Resident Indian,Home Loan - PSU Bank,First-time Homebuyer,Hooghly / Durgapur
+CLT-1492,Debasish Roy,26,+91 9433219832,IT / Tech Professional,Resident Indian,Self-Funded / Full Equity,Real Estate Investor,Kolkata
+CLT-1493,Deepak Das,35,+91 8334716442,Business Owner / Trader,Resident Indian,Home Loan - PSU Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1494,Vikram Choudhury,32,+91 9874135093,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1495,Manoj Dutta,49,+91 9875816517,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Mumbai / Pune
+CLT-1496,Ananya Chakraborty,44,+91 8334446888,Corporate Executive,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1497,Ananya Sharma,50,+91 9875952063,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1498,Arindam Singhania,44,+91 9830755101,Corporate Executive,NRI - Middle East,Home Loan - Private Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1499,Sunita Banerjee,49,+91 9433106753,Chartered Accountant / Lawyer,NRI - US/UK/Singapore,Home Loan - PSU Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1500,Swati Agarwal,45,+91 9875279140,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1501,Rohan Roy,40,+91 9875135977,Corporate Executive,Resident Indian,Home Loan - PSU Bank,First-time Homebuyer,Howrah
+CLT-1502,Indranil Dutta,54,+91 9163537790,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,Real Estate Investor,Kolkata
+CLT-1503,Sneha Singhania,32,+91 9433366746,IT / Tech Professional,Resident Indian,Self-Funded / Full Equity,Upgrader / Luxury Buyer,Mumbai / Pune
+CLT-1504,Sayan Singhania,38,+91 8335822349,IT / Tech Professional,Resident Indian,Home Loan - PSU Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1505,Aparna Singhania,25,+91 9830687436,Retired / PSU Senior,Resident Indian,Home Loan - PSU Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1506,Rituparna Bose,27,+91 9874600921,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1507,Rohan Banerjee,59,+91 9831691315,IT / Tech Professional,Resident Indian,Self-Funded / Full Equity,First-time Homebuyer,Kolkata
+CLT-1508,Sanjay Agarwal,26,+91 8335934324,IT / Tech Professional,Resident Indian,Self-Funded / Full Equity,First-time Homebuyer,Kolkata
+CLT-1509,Aparna Roy,46,+91 7003777767,Corporate Executive,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1510,Payel Kandoi,52,+91 9163779603,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Bengaluru
+CLT-1511,Priya Mitra,53,+91 9433495315,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Howrah
+CLT-1512,Debasish Mitra,52,+91 8335765164,IT / Tech Professional,Resident Indian,Home Loan - PSU Bank,First-time Homebuyer,Kolkata
+CLT-1513,Tanmoy Gupta,40,+91 9875977260,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Mumbai / Pune
+CLT-1514,Sanjay Agarwal,36,+91 9830698694,Corporate Executive,NRI - Middle East,Self-Funded / Full Equity,Upgrader / Luxury Buyer,Howrah
+CLT-1515,Debasish Dutta,42,+91 8335185812,IT / Tech Professional,Resident Indian,Self-Funded / Full Equity,Real Estate Investor,Kolkata
+CLT-1516,Kunal Chakraborty,31,+91 6290709660,Retired / PSU Senior,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Howrah
+CLT-1517,Sayan Bose,44,+91 7003739418,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1518,Abhishek Das,27,+91 6290526821,Doctor / Healthcare,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1519,Amit Dutta,64,+91 8334638700,Business Owner / Trader,Resident Indian,Home Loan - PSU Bank,Real Estate Investor,Howrah
+CLT-1520,Aparna Sen,46,+91 9874528953,Doctor / Healthcare,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1521,Pooja Singhania,25,+91 6290678557,Chartered Accountant / Lawyer,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1522,Abhishek Sharma,39,+91 6290422515,IT / Tech Professional,NRI - Middle East,Home Loan - Private Bank,Retirement Planner,Howrah
+CLT-1523,Deepak Chatterjee,33,+91 9875767852,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Dubai
+CLT-1524,Alok Gupta,51,+91 7004204388,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,Real Estate Investor,Kolkata
+CLT-1525,Debasish Singhania,38,+91 9874936539,IT / Tech Professional,Resident Indian,Self-Funded / Full Equity,First-time Homebuyer,Kolkata
+CLT-1526,Abhishek Singhania,46,+91 9831033053,Retired / PSU Senior,Resident Indian,Home Loan - PSU Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1527,Rajesh Kandoi,28,+91 9830007971,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,Real Estate Investor,Kolkata
+CLT-1528,Tanmoy Sharma,44,+91 9163677964,IT / Tech Professional,Resident Indian,Self-Funded / Full Equity,First-time Homebuyer,Kolkata
+CLT-1529,Sourav Dutta,27,+91 9830861510,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1530,Pooja Choudhury,33,+91 8334114460,Doctor / Healthcare,Resident Indian,Home Loan - Private Bank,Real Estate Investor,Howrah
+CLT-1531,Shweta Sen,62,+91 8335238394,IT / Tech Professional,Resident Indian,Home Loan - PSU Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1532,Swati Dutta,39,+91 8334308385,IT / Tech Professional,NRI - Middle East,Home Loan - Private Bank,Real Estate Investor,Kolkata
+CLT-1533,Vikram Saha,38,+91 9830218088,Corporate Executive,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Bengaluru
+CLT-1534,Manoj Sen,45,+91 8335707926,IT / Tech Professional,Resident Indian,Home Loan - PSU Bank,Upgrader / Luxury Buyer,Hooghly / Durgapur
+CLT-1535,Sneha Agarwal,40,+91 9163009447,Corporate Executive,Resident Indian,Self-Funded / Full Equity,First-time Homebuyer,Kolkata
+CLT-1536,Swati Chakraborty,29,+91 8334755154,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1537,Deepak Roy,48,+91 9836578022,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Howrah
+CLT-1538,Sunita Kandoi,33,+91 9163704217,IT / Tech Professional,Resident Indian,Self-Funded / Full Equity,Retirement Planner,Kolkata
+CLT-1539,Shweta Chatterjee,49,+91 9836605275,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1540,Indranil Kandoi,35,+91 6290156423,Doctor / Healthcare,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1541,Ananya Chatterjee,29,+91 9433590393,Business Owner / Trader,Resident Indian,Home Loan - PSU Bank,First-time Homebuyer,Kolkata
+CLT-1542,Rohan Agarwal,39,+91 7004083629,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1543,Tanmoy Kandoi,29,+91 6290277091,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1544,Ananya Sharma,52,+91 8335077135,Corporate Executive,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1545,Kunal Roy,33,+91 6290877681,IT / Tech Professional,NRI - Middle East,Home Loan - PSU Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1546,Sourav Kandoi,31,+91 9836975989,Doctor / Healthcare,Resident Indian,Home Loan - Private Bank,Real Estate Investor,Kolkata
+CLT-1547,Aparna Bhattacharya,50,+91 9433792274,Chartered Accountant / Lawyer,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1548,Swati Jain,55,+91 9836902849,Corporate Executive,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Howrah
+CLT-1549,Rajesh Bhattacharya,34,+91 9831613636,IT / Tech Professional,NRI - US/UK/Singapore,Home Loan - Private Bank,Retirement Planner,Dubai
+CLT-1550,Shweta Mukherjee,42,+91 8334058129,Chartered Accountant / Lawyer,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1551,Sourav Chatterjee,34,+91 9874830354,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,Retirement Planner,Howrah
+CLT-1552,Amit Saha,40,+91 9830359938,Corporate Executive,Resident Indian,Self-Funded / Full Equity,First-time Homebuyer,Bengaluru
+CLT-1553,Sayan Banerjee,38,+91 9874789450,Doctor / Healthcare,Resident Indian,Home Loan - PSU Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1554,Pradip Dutta,31,+91 9163631425,Retired / PSU Senior,Resident Indian,Home Loan - Private Bank,Real Estate Investor,Dubai
+CLT-1555,Alok Kandoi,35,+91 8335627198,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1556,Vikram Dutta,35,+91 9433076494,Corporate Executive,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1557,Deepak Mitra,37,+91 8334475481,IT / Tech Professional,NRI - US/UK/Singapore,Home Loan - Private Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1558,Sneha Agarwal,33,+91 9830726975,Corporate Executive,Resident Indian,Self-Funded / Full Equity,Upgrader / Luxury Buyer,Hooghly / Durgapur
+CLT-1559,Manish Bhattacharya,34,+91 6290986947,IT / Tech Professional,Resident Indian,Self-Funded / Full Equity,First-time Homebuyer,Bengaluru
+CLT-1560,Sayan Mitra,45,+91 9831638065,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1561,Tanmoy Agarwal,25,+91 8335400895,Doctor / Healthcare,NRI - US/UK/Singapore,Home Loan - PSU Bank,Real Estate Investor,Singapore / London
+CLT-1562,Manoj Banerjee,51,+91 7004405527,Corporate Executive,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1563,Rajesh Bhattacharya,31,+91 9830059050,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Mumbai / Pune
+CLT-1564,Arindam Gupta,32,+91 9875275047,IT / Tech Professional,Resident Indian,Self-Funded / Full Equity,Upgrader / Luxury Buyer,Kolkata
+CLT-1565,Rajesh Sharma,55,+91 9836545906,Corporate Executive,Resident Indian,Home Loan - Private Bank,Real Estate Investor,Kolkata
+CLT-1566,Debasish Singhania,44,+91 7003194935,IT / Tech Professional,Resident Indian,Self-Funded / Full Equity,Real Estate Investor,Siliguri
+CLT-1567,Rajesh Das,37,+91 9875113086,Doctor / Healthcare,Resident Indian,Home Loan - PSU Bank,Retirement Planner,Kolkata
+CLT-1568,Rohan Banerjee,35,+91 6290622022,IT / Tech Professional,Resident Indian,Self-Funded / Full Equity,First-time Homebuyer,Kolkata
+CLT-1569,Tanmoy Kandoi,65,+91 9433329770,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1570,Abhishek Mitra,37,+91 8334102359,IT / Tech Professional,Resident Indian,Home Loan - PSU Bank,First-time Homebuyer,Kolkata
+CLT-1571,Sandip Mitra,40,+91 9874373912,Corporate Executive,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1572,Kunal Sharma,29,+91 9875778617,IT / Tech Professional,Resident Indian,Home Loan - PSU Bank,Real Estate Investor,Kolkata
+CLT-1573,Sunita Dutta,61,+91 8334726982,IT / Tech Professional,Resident Indian,Home Loan - PSU Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1574,Manish Kandoi,27,+91 7004511446,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Siliguri
+CLT-1575,Pooja Chatterjee,43,+91 6290164579,Corporate Executive,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Bengaluru
+CLT-1576,Rohan Dutta,36,+91 6290365917,Corporate Executive,Resident Indian,Home Loan - PSU Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1577,Tanmoy Sen,41,+91 7004849357,Business Owner / Trader,NRI - Middle East,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1578,Deepak Mitra,39,+91 9163290330,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Mumbai / Pune
+CLT-1579,Arindam Sharma,25,+91 7003245752,Business Owner / Trader,NRI - US/UK/Singapore,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1580,Subhashis Gupta,31,+91 9875035692,Corporate Executive,NRI - US/UK/Singapore,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1581,Swati Gupta,54,+91 7003601088,Business Owner / Trader,Resident Indian,Home Loan - PSU Bank,First-time Homebuyer,Kolkata
+CLT-1582,Pooja Roy,39,+91 8334924368,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1583,Priya Sen,49,+91 6290178998,IT / Tech Professional,Resident Indian,Home Loan - PSU Bank,First-time Homebuyer,Kolkata
+CLT-1584,Aparna Bhattacharya,41,+91 7004688231,Business Owner / Trader,Resident Indian,Home Loan - PSU Bank,First-time Homebuyer,Siliguri
+CLT-1585,Priya Mitra,27,+91 7004244566,Business Owner / Trader,NRI - Middle East,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1586,Swati Bhattacharya,41,+91 9830189150,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1587,Aparna Saha,52,+91 9836124958,Chartered Accountant / Lawyer,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Howrah
+CLT-1588,Tanmoy Sharma,45,+91 6290936519,Corporate Executive,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Singapore / London
+CLT-1589,Shweta Roy,45,+91 9163766700,Doctor / Healthcare,NRI - US/UK/Singapore,Home Loan - Private Bank,Retirement Planner,Kolkata
+CLT-1590,Arindam Banerjee,38,+91 8335347493,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1591,Ananya Saha,42,+91 6290546963,Corporate Executive,NRI - Middle East,Self-Funded / Full Equity,First-time Homebuyer,Kolkata
+CLT-1592,Payel Choudhury,27,+91 6290423329,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,Retirement Planner,Kolkata
+CLT-1593,Arindam Kandoi,47,+91 9874463385,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1594,Aparna Chakraborty,45,+91 9433151453,Corporate Executive,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1595,Abhishek Jain,28,+91 9836615353,Corporate Executive,Resident Indian,Home Loan - PSU Bank,First-time Homebuyer,Bengaluru
+CLT-1596,Abhishek Bose,53,+91 9433386225,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1597,Rohan Kandoi,44,+91 9875383831,Chartered Accountant / Lawyer,Resident Indian,Self-Funded / Full Equity,First-time Homebuyer,Kolkata
+CLT-1598,Pooja Chatterjee,31,+91 9831436459,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,Retirement Planner,Bengaluru
+CLT-1599,Manoj Singhania,25,+91 9433198963,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1600,Deepak Saha,38,+91 9836928424,Corporate Executive,Resident Indian,Self-Funded / Full Equity,First-time Homebuyer,Kolkata
+CLT-1601,Payel Bose,33,+91 9831391170,Corporate Executive,Resident Indian,Home Loan - PSU Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1602,Deepak Chatterjee,25,+91 8334470643,Retired / PSU Senior,Resident Indian,Self-Funded / Full Equity,First-time Homebuyer,Kolkata
+CLT-1603,Rajesh Mitra,33,+91 8334910004,Doctor / Healthcare,Resident Indian,Home Loan - PSU Bank,Upgrader / Luxury Buyer,Mumbai / Pune
+CLT-1604,Swati Sharma,32,+91 7004619732,IT / Tech Professional,Resident Indian,Self-Funded / Full Equity,First-time Homebuyer,Bengaluru
+CLT-1605,Aparna Sharma,25,+91 7004712290,Business Owner / Trader,Resident Indian,Self-Funded / Full Equity,First-time Homebuyer,Hooghly / Durgapur
+CLT-1606,Priya Agarwal,41,+91 9875101535,Business Owner / Trader,Resident Indian,Self-Funded / Full Equity,Real Estate Investor,Bengaluru
+CLT-1607,Alok Chakraborty,40,+91 6290899707,IT / Tech Professional,Resident Indian,Home Loan - PSU Bank,First-time Homebuyer,Kolkata
+CLT-1608,Aparna Kandoi,41,+91 7003594558,Corporate Executive,NRI - US/UK/Singapore,Home Loan - Private Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1609,Tanmoy Dutta,34,+91 9433181981,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Howrah
+CLT-1610,Shweta Sharma,40,+91 6290789898,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1611,Priya Bose,51,+91 9831361023,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1612,Indranil Sharma,40,+91 8335518143,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1613,Aparna Singhania,40,+91 8334749417,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,Real Estate Investor,Kolkata
+CLT-1614,Pooja Sharma,28,+91 9831957533,IT / Tech Professional,Resident Indian,Home Loan - PSU Bank,First-time Homebuyer,Kolkata
+CLT-1615,Alok Mitra,38,+91 9875378033,Business Owner / Trader,NRI - Middle East,Home Loan - Private Bank,First-time Homebuyer,Bengaluru
+CLT-1616,Pradip Chatterjee,48,+91 9831526434,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Mumbai / Pune
+CLT-1617,Amit Roy,28,+91 8335265066,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1618,Pooja Sen,44,+91 6290085143,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1619,Sayan Mitra,26,+91 8334704202,Corporate Executive,Resident Indian,Self-Funded / Full Equity,First-time Homebuyer,Kolkata
+CLT-1620,Alok Kandoi,33,+91 9875673248,Business Owner / Trader,Resident Indian,Home Loan - PSU Bank,Real Estate Investor,Bengaluru
+CLT-1621,Abhishek Sharma,25,+91 9875851487,Corporate Executive,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1622,Sneha Saha,25,+91 8334036657,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1623,Manoj Das,50,+91 9163592320,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,Retirement Planner,Kolkata
+CLT-1624,Arindam Gupta,30,+91 7004400135,Chartered Accountant / Lawyer,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1625,Kunal Chatterjee,61,+91 8335202243,Business Owner / Trader,Resident Indian,Home Loan - PSU Bank,First-time Homebuyer,Kolkata
+CLT-1626,Pradip Mitra,38,+91 9433863252,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Hooghly / Durgapur
+CLT-1627,Manoj Das,31,+91 9875853452,Corporate Executive,NRI - Middle East,Self-Funded / Full Equity,First-time Homebuyer,Dubai
+CLT-1628,Ananya Bose,54,+91 8335379929,Chartered Accountant / Lawyer,Resident Indian,Self-Funded / Full Equity,First-time Homebuyer,Kolkata
+CLT-1629,Manish Roy,45,+91 8334837262,Chartered Accountant / Lawyer,Resident Indian,Home Loan - PSU Bank,First-time Homebuyer,Mumbai / Pune
+CLT-1630,Priya Sen,43,+91 6290699512,IT / Tech Professional,Resident Indian,Home Loan - PSU Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1631,Sourav Mukherjee,30,+91 9875350902,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1632,Payel Dutta,53,+91 8335735766,IT / Tech Professional,Resident Indian,Self-Funded / Full Equity,Retirement Planner,Kolkata
+CLT-1633,Rohan Bhattacharya,40,+91 9433895244,Corporate Executive,Resident Indian,Self-Funded / Full Equity,Retirement Planner,Kolkata
+CLT-1634,Ananya Agarwal,32,+91 9874788558,Doctor / Healthcare,Resident Indian,Home Loan - PSU Bank,First-time Homebuyer,Kolkata
+CLT-1635,Payel Singhania,45,+91 9433530695,Doctor / Healthcare,Resident Indian,Home Loan - PSU Bank,First-time Homebuyer,Siliguri
+CLT-1636,Sanjay Singhania,28,+91 7003661898,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1637,Payel Jain,55,+91 9875203202,IT / Tech Professional,Resident Indian,Home Loan - PSU Bank,Real Estate Investor,Kolkata
+CLT-1638,Rohan Mitra,43,+91 9433782594,Retired / PSU Senior,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1639,Aparna Ghosh,55,+91 9875395689,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,Retirement Planner,Kolkata
+CLT-1640,Alok Chakraborty,37,+91 8334501089,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,Real Estate Investor,Kolkata
+CLT-1641,Sanjay Choudhury,40,+91 7004861530,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1642,Sourav Sen,33,+91 9830413035,Doctor / Healthcare,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1643,Sneha Chakraborty,49,+91 7004306182,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Siliguri
+CLT-1644,Abhishek Sen,41,+91 8335723138,Chartered Accountant / Lawyer,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1645,Abhishek Choudhury,25,+91 9831234069,Corporate Executive,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Mumbai / Pune
+CLT-1646,Shweta Kandoi,33,+91 8334835131,Corporate Executive,Resident Indian,Home Loan - PSU Bank,First-time Homebuyer,Kolkata
+CLT-1647,Alok Chakraborty,36,+91 7004460996,Doctor / Healthcare,Resident Indian,Home Loan - PSU Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1648,Sourav Bhattacharya,60,+91 7004557752,Business Owner / Trader,NRI - US/UK/Singapore,Home Loan - PSU Bank,First-time Homebuyer,Kolkata
+CLT-1649,Rituparna Singhania,49,+91 9874148909,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1650,Manish Bose,27,+91 9874568546,Chartered Accountant / Lawyer,Resident Indian,Self-Funded / Full Equity,Retirement Planner,Kolkata
+CLT-1651,Swati Ghosh,30,+91 9830413645,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Bengaluru
+CLT-1652,Sunita Bose,26,+91 9831261549,IT / Tech Professional,NRI - US/UK/Singapore,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1653,Rituparna Jain,48,+91 9830931301,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Mumbai / Pune
+CLT-1654,Abhishek Banerjee,50,+91 8335515986,Business Owner / Trader,Resident Indian,Self-Funded / Full Equity,First-time Homebuyer,Bengaluru
+CLT-1655,Sandip Dutta,33,+91 7003466260,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Siliguri
+CLT-1656,Ananya Agarwal,37,+91 7003954649,Business Owner / Trader,Resident Indian,Self-Funded / Full Equity,Upgrader / Luxury Buyer,Kolkata
+CLT-1657,Manish Chatterjee,34,+91 9874969622,IT / Tech Professional,Resident Indian,Home Loan - PSU Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1658,Aparna Jain,43,+91 7004255227,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1659,Ananya Jain,57,+91 8335693324,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Dubai
+CLT-1660,Abhishek Chatterjee,50,+91 9836762848,IT / Tech Professional,NRI - US/UK/Singapore,Home Loan - Private Bank,Real Estate Investor,Kolkata
+CLT-1661,Swati Mukherjee,31,+91 8334651857,IT / Tech Professional,NRI - Middle East,Self-Funded / Full Equity,Real Estate Investor,Kolkata
+CLT-1662,Priya Saha,32,+91 9830409770,IT / Tech Professional,Resident Indian,Home Loan - PSU Bank,First-time Homebuyer,Kolkata
+CLT-1663,Sourav Bhattacharya,36,+91 7003180983,IT / Tech Professional,Resident Indian,Self-Funded / Full Equity,Upgrader / Luxury Buyer,Kolkata
+CLT-1664,Sandip Kandoi,41,+91 7003654811,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Siliguri
+CLT-1665,Sourav Bhattacharya,36,+91 9163827873,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1666,Pradip Roy,37,+91 6290038129,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1667,Amit Singhania,25,+91 8335576483,Doctor / Healthcare,Resident Indian,Home Loan - Private Bank,Real Estate Investor,Kolkata
+CLT-1668,Alok Choudhury,66,+91 9875111961,IT / Tech Professional,Resident Indian,Home Loan - PSU Bank,Real Estate Investor,Kolkata
+CLT-1669,Kunal Singhania,29,+91 6290186226,IT / Tech Professional,NRI - Middle East,Home Loan - Private Bank,First-time Homebuyer,Hooghly / Durgapur
+CLT-1670,Subhashis Choudhury,45,+91 9874957802,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1671,Sayan Chakraborty,54,+91 9163656752,IT / Tech Professional,Resident Indian,Home Loan - PSU Bank,First-time Homebuyer,Kolkata
+CLT-1672,Indranil Mukherjee,30,+91 9831602304,Chartered Accountant / Lawyer,Resident Indian,Home Loan - PSU Bank,Real Estate Investor,Kolkata
+CLT-1673,Pradip Singhania,46,+91 7004212756,Business Owner / Trader,Resident Indian,Self-Funded / Full Equity,Upgrader / Luxury Buyer,Howrah
+CLT-1674,Sanjay Banerjee,25,+91 6290552766,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1675,Sanjay Mitra,26,+91 9875497488,Corporate Executive,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Howrah
+CLT-1676,Kunal Mitra,33,+91 9830562661,Retired / PSU Senior,Resident Indian,Self-Funded / Full Equity,First-time Homebuyer,Kolkata
+CLT-1677,Sandip Agarwal,38,+91 8334048661,Corporate Executive,Resident Indian,Home Loan - PSU Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1678,Rohan Chatterjee,25,+91 8335272961,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Howrah
+CLT-1679,Sunita Gupta,40,+91 9433584849,Corporate Executive,Resident Indian,Self-Funded / Full Equity,Upgrader / Luxury Buyer,Kolkata
+CLT-1680,Abhishek Gupta,31,+91 8335063454,Chartered Accountant / Lawyer,Resident Indian,Home Loan - Private Bank,Real Estate Investor,Kolkata
+CLT-1681,Manish Dutta,41,+91 6290081891,Doctor / Healthcare,Resident Indian,Self-Funded / Full Equity,First-time Homebuyer,Hooghly / Durgapur
+CLT-1682,Payel Chakraborty,25,+91 7003585517,Business Owner / Trader,Resident Indian,Home Loan - PSU Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1683,Abhishek Sen,29,+91 9836642072,IT / Tech Professional,Resident Indian,Home Loan - PSU Bank,Real Estate Investor,Howrah
+CLT-1684,Debasish Gupta,29,+91 9831037203,Corporate Executive,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Siliguri
+CLT-1685,Alok Singhania,51,+91 7003018126,Doctor / Healthcare,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Howrah
+CLT-1686,Indranil Bhattacharya,38,+91 9836852809,IT / Tech Professional,Resident Indian,Home Loan - PSU Bank,First-time Homebuyer,Kolkata
+CLT-1687,Pradip Agarwal,40,+91 9836017611,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Siliguri
+CLT-1688,Rohan Bhattacharya,31,+91 7003549586,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1689,Priya Ghosh,50,+91 7004983173,Business Owner / Trader,Resident Indian,Home Loan - PSU Bank,Real Estate Investor,Bengaluru
+CLT-1690,Aparna Agarwal,50,+91 7003378893,IT / Tech Professional,Resident Indian,Home Loan - PSU Bank,First-time Homebuyer,Kolkata
+CLT-1691,Manoj Dutta,29,+91 9830283464,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Hooghly / Durgapur
+CLT-1692,Sayan Mitra,55,+91 9433113998,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1693,Tanmoy Saha,55,+91 8335284249,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1694,Amit Chatterjee,27,+91 9433749783,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1695,Rituparna Dutta,25,+91 8334157667,Business Owner / Trader,Resident Indian,Home Loan - PSU Bank,Retirement Planner,Dubai
+CLT-1696,Subhashis Banerjee,40,+91 8334469246,Corporate Executive,Resident Indian,Home Loan - PSU Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1697,Arindam Kandoi,33,+91 7003136018,Chartered Accountant / Lawyer,Resident Indian,Home Loan - Private Bank,Real Estate Investor,Kolkata
+CLT-1698,Shweta Sharma,25,+91 7004696529,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Mumbai / Pune
+CLT-1699,Sandip Choudhury,27,+91 9836153425,Corporate Executive,Resident Indian,Home Loan - PSU Bank,Retirement Planner,Kolkata
+CLT-1700,Sanjay Dutta,39,+91 9163278386,Doctor / Healthcare,Resident Indian,Home Loan - PSU Bank,First-time Homebuyer,Howrah
+CLT-1701,Sneha Gupta,25,+91 9836602536,IT / Tech Professional,NRI - Middle East,Home Loan - PSU Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1702,Sanjay Bhattacharya,46,+91 9836085727,Business Owner / Trader,Resident Indian,Home Loan - PSU Bank,First-time Homebuyer,Kolkata
+CLT-1703,Sanjay Sharma,32,+91 9831329069,Retired / PSU Senior,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Hooghly / Durgapur
+CLT-1704,Subhashis Dutta,37,+91 9831385716,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,Real Estate Investor,Bengaluru
+CLT-1705,Sayan Das,43,+91 9875860792,Chartered Accountant / Lawyer,Resident Indian,Self-Funded / Full Equity,First-time Homebuyer,Mumbai / Pune
+CLT-1706,Kunal Ghosh,62,+91 9831252945,Corporate Executive,Resident Indian,Self-Funded / Full Equity,First-time Homebuyer,Kolkata
+CLT-1707,Manoj Das,55,+91 8335672356,Chartered Accountant / Lawyer,Resident Indian,Home Loan - PSU Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1708,Manish Bose,34,+91 7003077532,Retired / PSU Senior,NRI - Middle East,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1709,Sourav Bhattacharya,37,+91 9163257605,Corporate Executive,Resident Indian,Home Loan - PSU Bank,Upgrader / Luxury Buyer,Howrah
+CLT-1710,Sourav Das,41,+91 8334689401,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Mumbai / Pune
+CLT-1711,Sunita Chakraborty,30,+91 9433480242,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,Retirement Planner,Bengaluru
+CLT-1712,Rituparna Roy,38,+91 9433230736,IT / Tech Professional,Resident Indian,Home Loan - PSU Bank,First-time Homebuyer,Kolkata
+CLT-1713,Subhashis Ghosh,35,+91 9831151513,Chartered Accountant / Lawyer,Resident Indian,Home Loan - PSU Bank,Upgrader / Luxury Buyer,Hooghly / Durgapur
+CLT-1714,Sanjay Bose,37,+91 8334728177,Doctor / Healthcare,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Howrah
+CLT-1715,Payel Bhattacharya,67,+91 9433001811,IT / Tech Professional,Resident Indian,Home Loan - PSU Bank,Upgrader / Luxury Buyer,Bengaluru
+CLT-1716,Priya Singhania,25,+91 9875668575,IT / Tech Professional,Resident Indian,Self-Funded / Full Equity,First-time Homebuyer,Kolkata
+CLT-1717,Sunita Jain,51,+91 9831048734,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,Real Estate Investor,Howrah
+CLT-1718,Kunal Choudhury,29,+91 9874524190,Business Owner / Trader,Resident Indian,Self-Funded / Full Equity,First-time Homebuyer,Kolkata
+CLT-1719,Indranil Bhattacharya,35,+91 9163096134,Doctor / Healthcare,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1720,Tanmoy Roy,33,+91 8334150684,Business Owner / Trader,Resident Indian,Home Loan - PSU Bank,First-time Homebuyer,Dubai
+CLT-1721,Rituparna Singhania,25,+91 9874328478,Corporate Executive,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1722,Manish Bhattacharya,42,+91 9874981835,IT / Tech Professional,Resident Indian,Home Loan - PSU Bank,Real Estate Investor,Singapore / London
+CLT-1723,Sandip Roy,40,+91 9875516501,Chartered Accountant / Lawyer,Resident Indian,Home Loan - Private Bank,Retirement Planner,Kolkata
+CLT-1724,Rituparna Mitra,40,+91 8334000733,IT / Tech Professional,NRI - US/UK/Singapore,Home Loan - Private Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1725,Abhishek Bose,37,+91 9831098635,Retired / PSU Senior,Resident Indian,Home Loan - PSU Bank,First-time Homebuyer,Kolkata
+CLT-1726,Kunal Sen,35,+91 9831619770,IT / Tech Professional,Resident Indian,Self-Funded / Full Equity,Upgrader / Luxury Buyer,Howrah
+CLT-1727,Pooja Bose,27,+91 8335150469,IT / Tech Professional,Resident Indian,Home Loan - PSU Bank,Retirement Planner,Howrah
+CLT-1728,Aparna Roy,62,+91 9830165291,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Howrah
+CLT-1729,Alok Chakraborty,61,+91 7004326719,IT / Tech Professional,Resident Indian,Home Loan - PSU Bank,First-time Homebuyer,Kolkata
+CLT-1730,Pooja Chakraborty,26,+91 8334755903,Doctor / Healthcare,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1731,Vikram Bose,41,+91 9830314989,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1732,Sayan Das,47,+91 9836725375,Business Owner / Trader,Resident Indian,Home Loan - PSU Bank,First-time Homebuyer,Siliguri
+CLT-1733,Amit Singhania,47,+91 8335050076,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1734,Sanjay Gupta,26,+91 9836586253,Corporate Executive,Resident Indian,Self-Funded / Full Equity,First-time Homebuyer,Kolkata
+CLT-1735,Shweta Chatterjee,35,+91 9836891016,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,Real Estate Investor,Kolkata
+CLT-1736,Manish Mukherjee,38,+91 7004056875,Business Owner / Trader,Resident Indian,Self-Funded / Full Equity,First-time Homebuyer,Bengaluru
+CLT-1737,Sourav Saha,26,+91 9836762812,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Siliguri
+CLT-1738,Deepak Banerjee,39,+91 9831034540,IT / Tech Professional,NRI - Middle East,Home Loan - PSU Bank,First-time Homebuyer,Hooghly / Durgapur
+CLT-1739,Ananya Choudhury,54,+91 9836044579,Business Owner / Trader,Resident Indian,Home Loan - PSU Bank,First-time Homebuyer,Kolkata
+CLT-1740,Manish Ghosh,41,+91 6290039086,IT / Tech Professional,Resident Indian,Home Loan - PSU Bank,First-time Homebuyer,Bengaluru
+CLT-1741,Rituparna Sen,46,+91 8334461362,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,Retirement Planner,Kolkata
+CLT-1742,Sandip Kandoi,32,+91 9831910455,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1743,Manish Chakraborty,42,+91 7003305495,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,Real Estate Investor,Bengaluru
+CLT-1744,Debasish Mukherjee,45,+91 9836150669,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1745,Kunal Bhattacharya,38,+91 8334903684,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1746,Sourav Sharma,36,+91 9831690656,IT / Tech Professional,Resident Indian,Home Loan - PSU Bank,First-time Homebuyer,Siliguri
+CLT-1747,Debasish Agarwal,40,+91 7004226108,Corporate Executive,NRI - US/UK/Singapore,Home Loan - Private Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1748,Manoj Roy,28,+91 7003662916,Corporate Executive,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1749,Pradip Ghosh,34,+91 7003035696,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1750,Kunal Chatterjee,53,+91 7004134009,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1751,Ananya Singhania,36,+91 9836927801,IT / Tech Professional,Resident Indian,Home Loan - PSU Bank,First-time Homebuyer,Bengaluru
+CLT-1752,Sunita Jain,45,+91 7004131686,Doctor / Healthcare,Resident Indian,Home Loan - PSU Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1753,Ananya Choudhury,36,+91 6290590984,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1754,Sanjay Agarwal,49,+91 9163458777,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,Real Estate Investor,Kolkata
+CLT-1755,Sneha Kandoi,32,+91 9830074818,Corporate Executive,Resident Indian,Self-Funded / Full Equity,Upgrader / Luxury Buyer,Kolkata
+CLT-1756,Tanmoy Sharma,29,+91 6290783004,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Dubai
+CLT-1757,Sourav Jain,37,+91 9831794416,Business Owner / Trader,Resident Indian,Self-Funded / Full Equity,Real Estate Investor,Kolkata
+CLT-1758,Ananya Bhattacharya,41,+91 8335901934,Doctor / Healthcare,Resident Indian,Home Loan - PSU Bank,Retirement Planner,Kolkata
+CLT-1759,Amit Ghosh,60,+91 9831080313,Retired / PSU Senior,Resident Indian,Self-Funded / Full Equity,Upgrader / Luxury Buyer,Kolkata
+CLT-1760,Debasish Mukherjee,37,+91 8335784629,Retired / PSU Senior,NRI - Middle East,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1761,Priya Agarwal,38,+91 9433989901,Doctor / Healthcare,Resident Indian,Home Loan - Private Bank,Real Estate Investor,Dubai
+CLT-1762,Priya Agarwal,44,+91 9874210920,Chartered Accountant / Lawyer,Resident Indian,Self-Funded / Full Equity,Retirement Planner,Howrah
+CLT-1763,Tanmoy Sharma,42,+91 6290007206,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1764,Sanjay Chakraborty,31,+91 7004273345,Corporate Executive,NRI - US/UK/Singapore,Self-Funded / Full Equity,Upgrader / Luxury Buyer,Bengaluru
+CLT-1765,Payel Sen,41,+91 8334375008,Business Owner / Trader,Resident Indian,Self-Funded / Full Equity,First-time Homebuyer,Kolkata
+CLT-1766,Ananya Sen,32,+91 7004597653,Chartered Accountant / Lawyer,Resident Indian,Home Loan - PSU Bank,First-time Homebuyer,Bengaluru
+CLT-1767,Priya Kandoi,39,+91 8334899609,Corporate Executive,Resident Indian,Home Loan - PSU Bank,Real Estate Investor,Kolkata
+CLT-1768,Rajesh Ghosh,43,+91 7003323391,Doctor / Healthcare,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Siliguri
+CLT-1769,Amit Das,28,+91 6290090719,Retired / PSU Senior,NRI - US/UK/Singapore,Home Loan - Private Bank,First-time Homebuyer,Siliguri
+CLT-1770,Rohan Chakraborty,53,+91 9874371986,Corporate Executive,Resident Indian,Home Loan - PSU Bank,First-time Homebuyer,Hooghly / Durgapur
+CLT-1771,Payel Banerjee,33,+91 8334013326,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1772,Indranil Chatterjee,27,+91 6290713215,Corporate Executive,Resident Indian,Home Loan - PSU Bank,Upgrader / Luxury Buyer,Dubai
+CLT-1773,Sunita Banerjee,27,+91 9433513542,Business Owner / Trader,Resident Indian,Self-Funded / Full Equity,First-time Homebuyer,Hooghly / Durgapur
+CLT-1774,Arindam Saha,35,+91 8335625344,Corporate Executive,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Mumbai / Pune
+CLT-1775,Manoj Bhattacharya,47,+91 8334429464,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Howrah
+CLT-1776,Pradip Banerjee,55,+91 9874825094,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,Retirement Planner,Kolkata
+CLT-1777,Ananya Das,27,+91 8335485797,Business Owner / Trader,Resident Indian,Self-Funded / Full Equity,First-time Homebuyer,Bengaluru
+CLT-1778,Rajesh Kandoi,38,+91 9836669561,Chartered Accountant / Lawyer,Resident Indian,Self-Funded / Full Equity,Upgrader / Luxury Buyer,Dubai
+CLT-1779,Sayan Sharma,29,+91 7003990022,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1780,Tanmoy Bose,50,+91 9830639194,IT / Tech Professional,Resident Indian,Home Loan - PSU Bank,First-time Homebuyer,Kolkata
+CLT-1781,Subhashis Bhattacharya,47,+91 9875831421,Doctor / Healthcare,Resident Indian,Home Loan - PSU Bank,Upgrader / Luxury Buyer,Howrah
+CLT-1782,Sandip Ghosh,34,+91 6290091572,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1783,Rituparna Singhania,30,+91 9163881794,Corporate Executive,Resident Indian,Self-Funded / Full Equity,Retirement Planner,Howrah
+CLT-1784,Swati Bose,50,+91 9433943739,IT / Tech Professional,Resident Indian,Self-Funded / Full Equity,First-time Homebuyer,Kolkata
+CLT-1785,Ananya Gupta,41,+91 6290514541,IT / Tech Professional,Resident Indian,Self-Funded / Full Equity,Retirement Planner,Kolkata
+CLT-1786,Kunal Roy,36,+91 8334376680,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,Real Estate Investor,Kolkata
+CLT-1787,Rituparna Jain,29,+91 7004555596,Doctor / Healthcare,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1788,Ananya Kandoi,64,+91 7004502157,Retired / PSU Senior,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1789,Tanmoy Mitra,55,+91 9836977475,Retired / PSU Senior,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Dubai
+CLT-1790,Rajesh Dutta,37,+91 9874867017,Doctor / Healthcare,Resident Indian,Self-Funded / Full Equity,Retirement Planner,Kolkata
+CLT-1791,Shweta Mukherjee,25,+91 6290839983,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1792,Shweta Mukherjee,45,+91 7004998618,Business Owner / Trader,Resident Indian,Self-Funded / Full Equity,Real Estate Investor,Kolkata
+CLT-1793,Abhishek Das,44,+91 9433766704,Corporate Executive,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1794,Vikram Agarwal,45,+91 9831104132,Retired / PSU Senior,Resident Indian,Home Loan - PSU Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1795,Aparna Mukherjee,64,+91 9836151774,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,Real Estate Investor,Kolkata
+CLT-1796,Vikram Agarwal,44,+91 7004630199,Corporate Executive,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1797,Rituparna Agarwal,51,+91 9433078392,IT / Tech Professional,Resident Indian,Home Loan - PSU Bank,First-time Homebuyer,Kolkata
+CLT-1798,Deepak Jain,63,+91 9831429650,Doctor / Healthcare,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1799,Arindam Dutta,36,+91 6290714871,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Howrah
+CLT-1800,Amit Bose,55,+91 7003495229,IT / Tech Professional,NRI - US/UK/Singapore,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1801,Vikram Chakraborty,39,+91 8335991145,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1802,Priya Choudhury,25,+91 6290146997,Chartered Accountant / Lawyer,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1803,Sourav Singhania,53,+91 6290678449,Chartered Accountant / Lawyer,Resident Indian,Home Loan - PSU Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1804,Alok Sen,46,+91 9433841976,Business Owner / Trader,Resident Indian,Self-Funded / Full Equity,Upgrader / Luxury Buyer,Bengaluru
+CLT-1805,Sanjay Ghosh,27,+91 8335234503,Chartered Accountant / Lawyer,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1806,Sunita Chatterjee,49,+91 9163946406,Chartered Accountant / Lawyer,NRI - Middle East,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1807,Payel Sen,32,+91 8335637498,Corporate Executive,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Dubai
+CLT-1808,Debasish Saha,30,+91 6290940845,Business Owner / Trader,NRI - US/UK/Singapore,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1809,Sneha Chatterjee,34,+91 9433572411,Business Owner / Trader,Resident Indian,Home Loan - PSU Bank,Retirement Planner,Siliguri
+CLT-1810,Abhishek Mukherjee,42,+91 8334999534,IT / Tech Professional,Resident Indian,Self-Funded / Full Equity,First-time Homebuyer,Kolkata
+CLT-1811,Manish Chatterjee,32,+91 9830678742,Retired / PSU Senior,Resident Indian,Home Loan - Private Bank,Retirement Planner,Howrah
+CLT-1812,Deepak Kandoi,26,+91 7004854252,Corporate Executive,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Siliguri
+CLT-1813,Indranil Roy,34,+91 7004531738,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Howrah
+CLT-1814,Tanmoy Mitra,35,+91 8334134284,Doctor / Healthcare,Resident Indian,Home Loan - PSU Bank,Retirement Planner,Kolkata
+CLT-1815,Indranil Saha,32,+91 9831286183,Business Owner / Trader,Resident Indian,Self-Funded / Full Equity,First-time Homebuyer,Kolkata
+CLT-1816,Manish Saha,27,+91 7003193419,IT / Tech Professional,Resident Indian,Self-Funded / Full Equity,Upgrader / Luxury Buyer,Siliguri
+CLT-1817,Rajesh Mitra,42,+91 9830690729,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1818,Tanmoy Sen,27,+91 9875690565,Doctor / Healthcare,Resident Indian,Self-Funded / Full Equity,First-time Homebuyer,Kolkata
+CLT-1819,Deepak Bose,42,+91 9433083661,Corporate Executive,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1820,Sayan Mitra,37,+91 9830776721,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1821,Priya Mitra,45,+91 8334709833,Doctor / Healthcare,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1822,Swati Agarwal,30,+91 9836505181,Corporate Executive,Resident Indian,Home Loan - PSU Bank,First-time Homebuyer,Hooghly / Durgapur
+CLT-1823,Subhashis Singhania,38,+91 8334064739,IT / Tech Professional,Resident Indian,Self-Funded / Full Equity,First-time Homebuyer,Bengaluru
+CLT-1824,Tanmoy Chakraborty,27,+91 8334543644,Business Owner / Trader,Resident Indian,Home Loan - PSU Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1825,Alok Banerjee,54,+91 9830142133,Chartered Accountant / Lawyer,Resident Indian,Self-Funded / Full Equity,Upgrader / Luxury Buyer,Kolkata
+CLT-1826,Manish Ghosh,31,+91 9433326843,Doctor / Healthcare,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1827,Abhishek Singhania,50,+91 9163114699,Chartered Accountant / Lawyer,Resident Indian,Home Loan - PSU Bank,Upgrader / Luxury Buyer,Dubai
+CLT-1828,Manoj Saha,34,+91 7003649995,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1829,Tanmoy Kandoi,42,+91 9163247006,Business Owner / Trader,Resident Indian,Self-Funded / Full Equity,First-time Homebuyer,Kolkata
+CLT-1830,Sneha Sen,44,+91 9874408049,Corporate Executive,Resident Indian,Home Loan - PSU Bank,First-time Homebuyer,Kolkata
+CLT-1831,Pooja Ghosh,25,+91 7003375231,Business Owner / Trader,Resident Indian,Home Loan - PSU Bank,First-time Homebuyer,Bengaluru
+CLT-1832,Rituparna Ghosh,31,+91 9830700399,Corporate Executive,Resident Indian,Self-Funded / Full Equity,First-time Homebuyer,Kolkata
+CLT-1833,Rohan Bhattacharya,30,+91 9875806947,IT / Tech Professional,NRI - Middle East,Self-Funded / Full Equity,First-time Homebuyer,Mumbai / Pune
+CLT-1834,Priya Gupta,34,+91 8334335584,Corporate Executive,Resident Indian,Self-Funded / Full Equity,First-time Homebuyer,Howrah
+CLT-1835,Manish Mukherjee,44,+91 8335415820,Doctor / Healthcare,Resident Indian,Home Loan - PSU Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1836,Swati Saha,25,+91 9830294287,Corporate Executive,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1837,Subhashis Choudhury,28,+91 9836856331,Doctor / Healthcare,Resident Indian,Home Loan - Private Bank,Retirement Planner,Howrah
+CLT-1838,Pradip Chakraborty,54,+91 9874766524,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,Retirement Planner,Kolkata
+CLT-1839,Sandip Agarwal,28,+91 9830680122,Corporate Executive,Resident Indian,Home Loan - PSU Bank,First-time Homebuyer,Howrah
+CLT-1840,Swati Bose,45,+91 8335659938,Business Owner / Trader,NRI - Middle East,Home Loan - Private Bank,Upgrader / Luxury Buyer,Bengaluru
+CLT-1841,Sayan Gupta,38,+91 9830132046,IT / Tech Professional,Resident Indian,Home Loan - PSU Bank,First-time Homebuyer,Kolkata
+CLT-1842,Alok Singhania,54,+91 9831456063,Business Owner / Trader,Resident Indian,Home Loan - PSU Bank,First-time Homebuyer,Kolkata
+CLT-1843,Sourav Jain,37,+91 8335358437,IT / Tech Professional,Resident Indian,Self-Funded / Full Equity,First-time Homebuyer,Siliguri
+CLT-1844,Rituparna Sen,28,+91 7003327419,IT / Tech Professional,Resident Indian,Home Loan - PSU Bank,Upgrader / Luxury Buyer,Hooghly / Durgapur
+CLT-1845,Swati Jain,41,+91 7003210726,IT / Tech Professional,Resident Indian,Self-Funded / Full Equity,First-time Homebuyer,Kolkata
+CLT-1846,Sayan Ghosh,37,+91 9830087252,Chartered Accountant / Lawyer,Resident Indian,Home Loan - Private Bank,Retirement Planner,Kolkata
+CLT-1847,Priya Gupta,43,+91 6290304009,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1848,Rajesh Banerjee,53,+91 9163651160,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Hooghly / Durgapur
+CLT-1849,Rohan Ghosh,25,+91 9831751631,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,Retirement Planner,Hooghly / Durgapur
+CLT-1850,Sanjay Ghosh,38,+91 6290588722,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,Retirement Planner,Kolkata
+CLT-1851,Sayan Saha,45,+91 9831436381,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Howrah
+CLT-1852,Sneha Kandoi,44,+91 9163563563,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1853,Ananya Jain,29,+91 8335806894,IT / Tech Professional,Resident Indian,Home Loan - PSU Bank,Upgrader / Luxury Buyer,Howrah
+CLT-1854,Swati Gupta,30,+91 6290195611,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,Retirement Planner,Bengaluru
+CLT-1855,Sourav Agarwal,59,+91 7004903682,IT / Tech Professional,Resident Indian,Home Loan - PSU Bank,First-time Homebuyer,Mumbai / Pune
+CLT-1856,Sourav Banerjee,55,+91 6290666151,Retired / PSU Senior,Resident Indian,Home Loan - PSU Bank,Upgrader / Luxury Buyer,Bengaluru
+CLT-1857,Rohan Sharma,37,+91 9875921514,Corporate Executive,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Bengaluru
+CLT-1858,Shweta Dutta,66,+91 9831225592,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,Retirement Planner,Kolkata
+CLT-1859,Sunita Choudhury,53,+91 9836067139,Business Owner / Trader,Resident Indian,Home Loan - PSU Bank,First-time Homebuyer,Hooghly / Durgapur
+CLT-1860,Rohan Ghosh,41,+91 8334703524,Corporate Executive,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1861,Swati Agarwal,50,+91 7004824753,Chartered Accountant / Lawyer,Resident Indian,Home Loan - PSU Bank,First-time Homebuyer,Kolkata
+CLT-1862,Alok Sharma,44,+91 8335223847,Corporate Executive,Resident Indian,Home Loan - PSU Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1863,Deepak Jain,25,+91 9875278735,IT / Tech Professional,NRI - US/UK/Singapore,Home Loan - Private Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1864,Alok Saha,40,+91 9830370208,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1865,Aparna Bhattacharya,51,+91 9831831395,Corporate Executive,Resident Indian,Home Loan - PSU Bank,Upgrader / Luxury Buyer,Siliguri
+CLT-1866,Sunita Kandoi,50,+91 9163622974,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,Retirement Planner,Kolkata
+CLT-1867,Ananya Ghosh,51,+91 9433668847,Retired / PSU Senior,Resident Indian,Home Loan - Private Bank,Retirement Planner,Howrah
+CLT-1868,Subhashis Agarwal,30,+91 7004087522,Business Owner / Trader,Resident Indian,Home Loan - PSU Bank,First-time Homebuyer,Kolkata
+CLT-1869,Swati Banerjee,52,+91 8335496479,Corporate Executive,Resident Indian,Self-Funded / Full Equity,Real Estate Investor,Kolkata
+CLT-1870,Kunal Sharma,49,+91 7004312761,Retired / PSU Senior,NRI - Middle East,Home Loan - PSU Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1871,Debasish Jain,43,+91 9875838118,Corporate Executive,Resident Indian,Home Loan - PSU Bank,First-time Homebuyer,Kolkata
+CLT-1872,Shweta Dutta,42,+91 6290660565,Corporate Executive,Resident Indian,Self-Funded / Full Equity,First-time Homebuyer,Kolkata
+CLT-1873,Sanjay Dutta,44,+91 9875153807,Doctor / Healthcare,Resident Indian,Self-Funded / Full Equity,First-time Homebuyer,Bengaluru
+CLT-1874,Alok Kandoi,52,+91 9874030514,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,Retirement Planner,Kolkata
+CLT-1875,Sandip Agarwal,27,+91 8334155442,IT / Tech Professional,Resident Indian,Self-Funded / Full Equity,Real Estate Investor,Howrah
+CLT-1876,Swati Sen,58,+91 7004916055,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1877,Priya Kandoi,53,+91 9836118464,IT / Tech Professional,Resident Indian,Home Loan - PSU Bank,Retirement Planner,Bengaluru
+CLT-1878,Sandip Sen,40,+91 8334379969,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1879,Rohan Mitra,28,+91 9874546149,Business Owner / Trader,Resident Indian,Self-Funded / Full Equity,Upgrader / Luxury Buyer,Kolkata
+CLT-1880,Aparna Agarwal,53,+91 9836859263,Retired / PSU Senior,Resident Indian,Home Loan - Private Bank,Real Estate Investor,Kolkata
+CLT-1881,Deepak Mukherjee,30,+91 9836730590,Corporate Executive,NRI - US/UK/Singapore,Home Loan - PSU Bank,Real Estate Investor,Dubai
+CLT-1882,Debasish Mitra,37,+91 9874651310,Doctor / Healthcare,Resident Indian,Home Loan - Private Bank,Retirement Planner,Howrah
+CLT-1883,Vikram Saha,39,+91 9836260853,Retired / PSU Senior,Resident Indian,Self-Funded / Full Equity,Upgrader / Luxury Buyer,Kolkata
+CLT-1884,Aparna Agarwal,35,+91 9836211948,Business Owner / Trader,Resident Indian,Home Loan - PSU Bank,First-time Homebuyer,Kolkata
+CLT-1885,Rohan Kandoi,59,+91 9831159135,Business Owner / Trader,Resident Indian,Home Loan - PSU Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1886,Rituparna Banerjee,41,+91 9874050294,Business Owner / Trader,NRI - Middle East,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1887,Abhishek Ghosh,30,+91 7004495974,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,Real Estate Investor,Hooghly / Durgapur
+CLT-1888,Deepak Sharma,46,+91 9163042376,Corporate Executive,Resident Indian,Home Loan - PSU Bank,Real Estate Investor,Hooghly / Durgapur
+CLT-1889,Abhishek Sharma,43,+91 9163415599,IT / Tech Professional,Resident Indian,Home Loan - PSU Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1890,Abhishek Kandoi,41,+91 9163587704,Chartered Accountant / Lawyer,Resident Indian,Home Loan - PSU Bank,First-time Homebuyer,Kolkata
+CLT-1891,Rajesh Chatterjee,27,+91 8334547254,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,Retirement Planner,Bengaluru
+CLT-1892,Pradip Saha,44,+91 8335379188,Corporate Executive,Resident Indian,Self-Funded / Full Equity,Retirement Planner,Kolkata
+CLT-1893,Ananya Das,26,+91 7004953354,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1894,Kunal Chakraborty,43,+91 9875668755,IT / Tech Professional,Resident Indian,Home Loan - PSU Bank,First-time Homebuyer,Kolkata
+CLT-1895,Abhishek Bhattacharya,65,+91 9874088879,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1896,Subhashis Sen,38,+91 9836076496,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1897,Rituparna Bhattacharya,40,+91 7004389188,Retired / PSU Senior,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Mumbai / Pune
+CLT-1898,Debasish Bose,61,+91 9874069938,Corporate Executive,Resident Indian,Home Loan - PSU Bank,First-time Homebuyer,Kolkata
+CLT-1899,Amit Chakraborty,34,+91 9875259541,Doctor / Healthcare,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Bengaluru
+CLT-1900,Shweta Mukherjee,30,+91 7004916154,IT / Tech Professional,Resident Indian,Self-Funded / Full Equity,Upgrader / Luxury Buyer,Kolkata
+CLT-1901,Deepak Mitra,28,+91 9433673000,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,Real Estate Investor,Bengaluru
+CLT-1902,Sandip Saha,27,+91 9163043826,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1903,Sneha Jain,39,+91 9163759079,Corporate Executive,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1904,Sayan Gupta,25,+91 9836737025,Doctor / Healthcare,Resident Indian,Home Loan - PSU Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1905,Sunita Banerjee,49,+91 7003109234,Retired / PSU Senior,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1906,Vikram Chatterjee,46,+91 9836911689,Doctor / Healthcare,Resident Indian,Self-Funded / Full Equity,First-time Homebuyer,Kolkata
+CLT-1907,Sunita Roy,25,+91 9831666260,Chartered Accountant / Lawyer,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1908,Sourav Dutta,45,+91 7004041863,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1909,Manoj Banerjee,51,+91 9433143072,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Mumbai / Pune
+CLT-1910,Sunita Choudhury,50,+91 9875386892,IT / Tech Professional,Resident Indian,Self-Funded / Full Equity,First-time Homebuyer,Siliguri
+CLT-1911,Arindam Sharma,39,+91 9830425734,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Bengaluru
+CLT-1912,Pradip Bose,35,+91 9874333334,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Howrah
+CLT-1913,Debasish Mitra,48,+91 9831181514,Doctor / Healthcare,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1914,Tanmoy Bose,25,+91 9433665940,Corporate Executive,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1915,Payel Das,41,+91 6290280413,Doctor / Healthcare,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1916,Kunal Bhattacharya,37,+91 9163029692,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1917,Sanjay Jain,32,+91 9433128241,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,Real Estate Investor,Kolkata
+CLT-1918,Alok Dutta,34,+91 9433662409,Retired / PSU Senior,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Mumbai / Pune
+CLT-1919,Manoj Bhattacharya,40,+91 7004904980,Corporate Executive,Resident Indian,Self-Funded / Full Equity,First-time Homebuyer,Kolkata
+CLT-1920,Tanmoy Bose,52,+91 9830331881,Corporate Executive,Resident Indian,Home Loan - PSU Bank,Real Estate Investor,Kolkata
+CLT-1921,Swati Jain,65,+91 7003579311,Corporate Executive,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1922,Sandip Das,26,+91 7003062219,Chartered Accountant / Lawyer,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1923,Rajesh Chatterjee,53,+91 9875919398,Chartered Accountant / Lawyer,NRI - US/UK/Singapore,Home Loan - Private Bank,Real Estate Investor,Kolkata
+CLT-1924,Sanjay Bhattacharya,37,+91 7003536034,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1925,Priya Roy,28,+91 8335145489,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Howrah
+CLT-1926,Vikram Das,56,+91 9830212988,Chartered Accountant / Lawyer,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1927,Kunal Banerjee,40,+91 7004123826,IT / Tech Professional,Resident Indian,Self-Funded / Full Equity,First-time Homebuyer,Kolkata
+CLT-1928,Sourav Sharma,44,+91 6290266815,Corporate Executive,Resident Indian,Home Loan - PSU Bank,Real Estate Investor,Siliguri
+CLT-1929,Sneha Roy,46,+91 7003114999,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Howrah
+CLT-1930,Sanjay Das,44,+91 8335814655,IT / Tech Professional,Resident Indian,Self-Funded / Full Equity,Upgrader / Luxury Buyer,Siliguri
+CLT-1931,Sandip Roy,66,+91 8334229874,Corporate Executive,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1932,Sanjay Agarwal,63,+91 9875909031,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Mumbai / Pune
+CLT-1933,Rajesh Choudhury,41,+91 9163619143,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1934,Priya Roy,42,+91 8335354171,Business Owner / Trader,Resident Indian,Self-Funded / Full Equity,First-time Homebuyer,Kolkata
+CLT-1935,Pooja Gupta,48,+91 7003823782,Business Owner / Trader,Resident Indian,Home Loan - PSU Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1936,Abhishek Saha,36,+91 9874726792,Retired / PSU Senior,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Bengaluru
+CLT-1937,Tanmoy Roy,40,+91 9831968024,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Dubai
+CLT-1938,Debasish Das,26,+91 9836066974,Corporate Executive,Resident Indian,Self-Funded / Full Equity,First-time Homebuyer,Kolkata
+CLT-1939,Aparna Dutta,40,+91 7004440945,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Bengaluru
+CLT-1940,Swati Saha,63,+91 6290060114,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1941,Abhishek Choudhury,54,+91 7004609005,Corporate Executive,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Siliguri
+CLT-1942,Priya Bose,47,+91 9831051597,Corporate Executive,Resident Indian,Home Loan - PSU Bank,First-time Homebuyer,Kolkata
+CLT-1943,Rituparna Bose,27,+91 9831879069,Chartered Accountant / Lawyer,Resident Indian,Home Loan - Private Bank,Retirement Planner,Kolkata
+CLT-1944,Rituparna Saha,48,+91 9875555962,Corporate Executive,Resident Indian,Home Loan - Private Bank,Real Estate Investor,Bengaluru
+CLT-1945,Payel Mitra,36,+91 9875266718,Corporate Executive,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Howrah
+CLT-1946,Tanmoy Sen,43,+91 9874894683,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1947,Sayan Chatterjee,41,+91 9831812912,IT / Tech Professional,Resident Indian,Self-Funded / Full Equity,Upgrader / Luxury Buyer,Kolkata
+CLT-1948,Amit Singhania,53,+91 9875297560,IT / Tech Professional,Resident Indian,Self-Funded / Full Equity,Real Estate Investor,Kolkata
+CLT-1949,Pradip Dutta,35,+91 9836216834,Business Owner / Trader,NRI - Middle East,Home Loan - PSU Bank,First-time Homebuyer,Kolkata
+CLT-1950,Shweta Saha,44,+91 9836834018,IT / Tech Professional,NRI - US/UK/Singapore,Self-Funded / Full Equity,Real Estate Investor,Kolkata
+CLT-1951,Arindam Gupta,50,+91 9831472536,Doctor / Healthcare,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1952,Rituparna Agarwal,38,+91 7004259890,Corporate Executive,Resident Indian,Home Loan - PSU Bank,First-time Homebuyer,Kolkata
+CLT-1953,Sunita Banerjee,60,+91 9836176152,Doctor / Healthcare,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1954,Sanjay Kandoi,50,+91 8335929804,Doctor / Healthcare,Resident Indian,Home Loan - PSU Bank,First-time Homebuyer,Bengaluru
+CLT-1955,Swati Das,40,+91 9836591856,Corporate Executive,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1956,Rajesh Ghosh,38,+91 9874804956,Business Owner / Trader,Resident Indian,Self-Funded / Full Equity,First-time Homebuyer,Howrah
+CLT-1957,Rajesh Mukherjee,35,+91 6290307932,IT / Tech Professional,Resident Indian,Home Loan - PSU Bank,First-time Homebuyer,Kolkata
+CLT-1958,Kunal Bose,55,+91 6290617564,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,Real Estate Investor,Howrah
+CLT-1959,Arindam Sharma,28,+91 7003442017,Corporate Executive,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Siliguri
+CLT-1960,Subhashis Mitra,44,+91 9830642681,Business Owner / Trader,Resident Indian,Self-Funded / Full Equity,Retirement Planner,Kolkata
+CLT-1961,Sunita Agarwal,45,+91 8335821644,Business Owner / Trader,Resident Indian,Self-Funded / Full Equity,First-time Homebuyer,Howrah
+CLT-1962,Alok Gupta,33,+91 7004434353,Business Owner / Trader,Resident Indian,Home Loan - PSU Bank,Retirement Planner,Kolkata
+CLT-1963,Aparna Choudhury,47,+91 9831818958,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1964,Swati Agarwal,43,+91 7003200242,Corporate Executive,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1965,Vikram Mukherjee,43,+91 6290882241,IT / Tech Professional,Resident Indian,Self-Funded / Full Equity,First-time Homebuyer,Siliguri
+CLT-1966,Subhashis Banerjee,42,+91 9875685243,Corporate Executive,Resident Indian,Home Loan - PSU Bank,First-time Homebuyer,Kolkata
+CLT-1967,Sayan Bose,32,+91 9874775077,Corporate Executive,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1968,Sunita Banerjee,27,+91 9831313968,Business Owner / Trader,Resident Indian,Self-Funded / Full Equity,First-time Homebuyer,Kolkata
+CLT-1969,Alok Sen,30,+91 8335871611,IT / Tech Professional,NRI - US/UK/Singapore,Home Loan - PSU Bank,First-time Homebuyer,Kolkata
+CLT-1970,Tanmoy Das,25,+91 9433045897,Chartered Accountant / Lawyer,Resident Indian,Home Loan - PSU Bank,Real Estate Investor,Kolkata
+CLT-1971,Swati Mitra,52,+91 9831016394,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1972,Kunal Dutta,36,+91 6290629164,Chartered Accountant / Lawyer,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1973,Shweta Choudhury,64,+91 9830084068,IT / Tech Professional,Resident Indian,Home Loan - PSU Bank,First-time Homebuyer,Kolkata
+CLT-1974,Vikram Saha,46,+91 9163093246,Corporate Executive,Resident Indian,Home Loan - Private Bank,Retirement Planner,Kolkata
+CLT-1975,Sunita Chatterjee,56,+91 8335160671,Corporate Executive,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1976,Sunita Bose,31,+91 7003050252,Retired / PSU Senior,NRI - Middle East,Home Loan - Private Bank,Real Estate Investor,Kolkata
+CLT-1977,Swati Sen,26,+91 8335413839,Business Owner / Trader,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Howrah
+CLT-1978,Sneha Sen,50,+91 7004749062,IT / Tech Professional,NRI - Middle East,Self-Funded / Full Equity,First-time Homebuyer,Siliguri
+CLT-1979,Tanmoy Bose,32,+91 7004720413,Retired / PSU Senior,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1980,Subhashis Agarwal,32,+91 9830857381,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1981,Deepak Singhania,27,+91 7003452356,Chartered Accountant / Lawyer,Resident Indian,Home Loan - PSU Bank,Upgrader / Luxury Buyer,Siliguri
+CLT-1982,Debasish Bhattacharya,31,+91 9830604519,Corporate Executive,NRI - Middle East,Self-Funded / Full Equity,First-time Homebuyer,Kolkata
+CLT-1983,Vikram Sen,27,+91 7003956979,Chartered Accountant / Lawyer,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1984,Tanmoy Ghosh,41,+91 9830739758,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1985,Pradip Chakraborty,41,+91 9163311498,Chartered Accountant / Lawyer,NRI - Middle East,Self-Funded / Full Equity,First-time Homebuyer,Kolkata
+CLT-1986,Kunal Das,38,+91 6290273595,Business Owner / Trader,Resident Indian,Home Loan - PSU Bank,First-time Homebuyer,Hooghly / Durgapur
+CLT-1987,Vikram Das,52,+91 9836420636,Business Owner / Trader,Resident Indian,Home Loan - PSU Bank,First-time Homebuyer,Hooghly / Durgapur
+CLT-1988,Sourav Gupta,48,+91 9836441913,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Howrah
+CLT-1989,Swati Banerjee,53,+91 9433351569,Doctor / Healthcare,NRI - Middle East,Home Loan - Private Bank,Real Estate Investor,Kolkata
+CLT-1990,Shweta Singhania,34,+91 9836717416,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1991,Aparna Sen,28,+91 9831592822,Doctor / Healthcare,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1992,Swati Chakraborty,25,+91 9874676849,IT / Tech Professional,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Howrah
+CLT-1993,Indranil Sharma,49,+91 9163254316,Corporate Executive,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1994,Sneha Singhania,52,+91 9874378822,Retired / PSU Senior,Resident Indian,Home Loan - Private Bank,Retirement Planner,Kolkata
+CLT-1995,Amit Banerjee,35,+91 9874491072,Retired / PSU Senior,Resident Indian,Home Loan - Private Bank,First-time Homebuyer,Kolkata
+CLT-1996,Manoj Singhania,39,+91 9830015523,IT / Tech Professional,NRI - Middle East,Home Loan - Private Bank,Real Estate Investor,Siliguri
+CLT-1997,Deepak Choudhury,51,+91 6290116060,IT / Tech Professional,NRI - US/UK/Singapore,Home Loan - PSU Bank,First-time Homebuyer,Kolkata
+CLT-1998,Pooja Kandoi,44,+91 9875275174,Business Owner / Trader,NRI - Middle East,Home Loan - Private Bank,Upgrader / Luxury Buyer,Kolkata
+CLT-1999,Abhishek Jain,25,+91 8335751755,IT / Tech Professional,Resident Indian,Home Loan - PSU Bank,First-time Homebuyer,Kolkata
+CLT-2000,Sneha Sharma,29,+91 8335018766,IT / Tech Professional,NRI - US/UK/Singapore,Home Loan - PSU Bank,Retirement Planner,Kolkata
